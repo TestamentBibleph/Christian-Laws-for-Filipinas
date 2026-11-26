@@ -1,0 +1,189 @@
+{
+ "id": "ordenamiento-de-alcala",
+ "title": "Ordenamiento de Alcalá",
+ "date": "1348",
+ "kind": "Surviving text",
+ "status": "text",
+ "lang": "es",
+ "summary": "Law issued by Alfonso XI at the Cortes of Alcalá de Henares. It fixed the order in which Castilian courts applied their sources and made the Partidas binding.",
+ "source": {
+  "edition": "Asso and Manuel, El ordenamiento de leyes que D. Alfonso XI hizo en las Cortes de Alcalá de Henares (Madrid, 1774).",
+  "urls": [
+   {
+    "label": "1774 edition (PDF on core.ac.uk)",
+    "url": "https://core.ac.uk/download/71516262.pdf"
+   }
+  ]
+ },
+ "notes": "The text is uncorrected OCR from the scanned edition, so it contains recognition errors, and the notes printed at the foot of the original pages are mixed into it. Check any passage against the scan before quoting it. Page markers show the position in the source PDF. The text is divided into six-page blocks because the title headings are too damaged to read automatically.",
+ "quality": "ocr",
+ "parts": [
+  {
+   "id": "pre",
+   "title": "Discurso preliminar (editors, 1774)",
+   "units": [
+    {
+     "id": "pre-c0",
+     "t": "PDF pages 1–6",
+     "f": 1
+    },
+    {
+     "id": "pre-c1",
+     "t": "PDF pages 7–12",
+     "f": 1
+    },
+    {
+     "id": "pre-c2",
+     "t": "PDF pages 13–18",
+     "f": 1
+    },
+    {
+     "id": "pre-c3",
+     "t": "PDF pages 19–24",
+     "f": 1
+    },
+    {
+     "id": "pre-c4",
+     "t": "PDF pages 25–30",
+     "f": 1
+    },
+    {
+     "id": "pre-c5",
+     "t": "PDF pages 31–36",
+     "f": 1
+    }
+   ]
+  },
+  {
+   "id": "law",
+   "title": "Ordenamiento de Alcalá",
+   "units": [
+    {
+     "id": "law-c5",
+     "t": "PDF pages 31–36",
+     "f": 1
+    },
+    {
+     "id": "law-c6",
+     "t": "PDF pages 37–42",
+     "f": 1
+    },
+    {
+     "id": "law-c7",
+     "t": "PDF pages 43–48",
+     "f": 1
+    },
+    {
+     "id": "law-c8",
+     "t": "PDF pages 49–54",
+     "f": 1
+    },
+    {
+     "id": "law-c9",
+     "t": "PDF pages 55–60",
+     "f": 1
+    },
+    {
+     "id": "law-c10",
+     "t": "PDF pages 61–66",
+     "f": 1
+    },
+    {
+     "id": "law-c11",
+     "t": "PDF pages 67–72",
+     "f": 1
+    },
+    {
+     "id": "law-c12",
+     "t": "PDF pages 73–78",
+     "f": 1
+    },
+    {
+     "id": "law-c13",
+     "t": "PDF pages 79–84",
+     "f": 1
+    },
+    {
+     "id": "law-c14",
+     "t": "PDF pages 85–90",
+     "f": 1
+    },
+    {
+     "id": "law-c15",
+     "t": "PDF pages 91–96",
+     "f": 1
+    },
+    {
+     "id": "law-c16",
+     "t": "PDF pages 97–102",
+     "f": 1
+    },
+    {
+     "id": "law-c17",
+     "t": "PDF pages 103–108",
+     "f": 1
+    },
+    {
+     "id": "law-c18",
+     "t": "PDF pages 109–114",
+     "f": 1
+    },
+    {
+     "id": "law-c19",
+     "t": "PDF pages 115–120",
+     "f": 1
+    },
+    {
+     "id": "law-c20",
+     "t": "PDF pages 121–126",
+     "f": 1
+    },
+    {
+     "id": "law-c21",
+     "t": "PDF pages 127–132",
+     "f": 1
+    },
+    {
+     "id": "law-c22",
+     "t": "PDF pages 133–138",
+     "f": 1
+    },
+    {
+     "id": "law-c23",
+     "t": "PDF pages 139–144",
+     "f": 1
+    },
+    {
+     "id": "law-c24",
+     "t": "PDF pages 145–150",
+     "f": 1
+    },
+    {
+     "id": "law-c25",
+     "t": "PDF pages 151–156",
+     "f": 1
+    },
+    {
+     "id": "law-c26",
+     "t": "PDF pages 157–162",
+     "f": 1
+    },
+    {
+     "id": "law-c27",
+     "t": "PDF pages 163–168",
+     "f": 1
+    },
+    {
+     "id": "law-c28",
+     "t": "PDF pages 169–174",
+     "f": 1
+    },
+    {
+     "id": "law-c29",
+     "t": "PDF pages 175–175",
+     "f": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1560 @@
+{
+ "id": "decretum-gratiani",
+ "title": "Decretum Gratiani (Concordia discordantium canonum)",
+ "date": "c. 1140–1150",
+ "kind": "Surviving text",
+ "status": "text",
+ "lang": "la",
+ "summary": "Gratian’s collection of canon law in three parts: 101 distinctiones on the sources of law, 36 causae divided into quaestiones, and the treatise De consecratione. Gratian’s own comments (dicta) are marked apart from the quoted canons.",
+ "source": {
+  "edition": "Friedberg, Corpus Iuris Canonici, vol. 1 (Leipzig, 1879), the “vulgate” text.",
+  "urls": []
+ },
+ "notes": "The Latin was supplied by the site owner as a PDF taken from www.internetsv.info, a transcription of Friedberg’s text. Confirm that site’s terms. The text keeps Friedberg’s spelling. Palea and canon markers are not yet separated.",
+ "quality": "clean",
+ "parts": [
+  {
+   "id": "p1",
+   "title": "Pars I: Distinctiones 1–101",
+   "units": [
+    {
+     "id": "p1-d1",
+     "t": "Distinctio 1",
+     "f": 1
+    },
+    {
+     "id": "p1-d2",
+     "t": "Distinctio 2",
+     "f": 1
+    },
+    {
+     "id": "p1-d3",
+     "t": "Distinctio 3",
+     "f": 1
+    },
+    {
+     "id": "p1-d4",
+     "t": "Distinctio 4",
+     "f": 1
+    },
+    {
+     "id": "p1-d5",
+     "t": "Distinctio 5",
+     "f": 1
+    },
+    {
+     "id": "p1-d6",
+     "t": "Distinctio 6",
+     "f": 1
+    },
+    {
+     "id": "p1-d7",
+     "t": "Distinctio 7",
+     "f": 1
+    },
+    {
+     "id": "p1-d8",
+     "t": "Distinctio 8",
+     "f": 1
+    },
+    {
+     "id": "p1-d9",
+     "t": "Distinctio 9",
+     "f": 1
+    },
+    {
+     "id": "p1-d10",
+     "t": "Distinctio 10",
+     "f": 1
+    },
+    {
+     "id": "p1-d11",
+     "t": "Distinctio 11",
+     "f": 1
+    },
+    {
+     "id": "p1-d12",
+     "t": "Distinctio 12",
+     "f": 1
+    },
+    {
+     "id": "p1-d13",
+     "t": "Distinctio 13",
+     "f": 1
+    },
+    {
+     "id": "p1-d14",
+     "t": "Distinctio 14",
+     "f": 1
+    },
+    {
+     "id": "p1-d15",
+     "t": "Distinctio 15",
+     "f": 1
+    },
+    {
+     "id": "p1-d16",
+     "t": "Distinctio 16",
+     "f": 1
+    },
+    {
+     "id": "p1-d17",
+     "t": "Distinctio 17",
+     "f": 1
+    },
+    {
+     "id": "p1-d18",
+     "t": "Distinctio 18",
+     "f": 1
+    },
+    {
+     "id": "p1-d19",
+     "t": "Distinctio 19",
+     "f": 1
+    },
+    {
+     "id": "p1-d20",
+     "t": "Distinctio 20",
+     "f": 1
+    },
+    {
+     "id": "p1-d21",
+     "t": "Distinctio 21",
+     "f": 1
+    },
+    {
+     "id": "p1-d22",
+     "t": "Distinctio 22",
+     "f": 1
+    },
+    {
+     "id": "p1-d23",
+     "t": "Distinctio 23",
+     "f": 1
+    },
+    {
+     "id": "p1-d24",
+     "t": "Distinctio 24",
+     "f": 1
+    },
+    {
+     "id": "p1-d25",
+     "t": "Distinctio 25",
+     "f": 1
+    },
+    {
+     "id": "p1-d26",
+     "t": "Distinctio 26",
+     "f": 1
+    },
+    {
+     "id": "p1-d27",
+     "t": "Distinctio 27",
+     "f": 1
+    },
+    {
+     "id": "p1-d28",
+     "t": "Distinctio 28",
+     "f": 1
+    },
+    {
+     "id": "p1-d29",
+     "t": "Distinctio 29",
+     "f": 1
+    },
+    {
+     "id": "p1-d30",
+     "t": "Distinctio 30",
+     "f": 1
+    },
+    {
+     "id": "p1-d31",
+     "t": "Distinctio 31",
+     "f": 1
+    },
+    {
+     "id": "p1-d32",
+     "t": "Distinctio 32",
+     "f": 1
+    },
+    {
+     "id": "p1-d33",
+     "t": "Distinctio 33",
+     "f": 1
+    },
+    {
+     "id": "p1-d34",
+     "t": "Distinctio 34",
+     "f": 1
+    },
+    {
+     "id": "p1-d35",
+     "t": "Distinctio 35",
+     "f": 1
+    },
+    {
+     "id": "p1-d36",
+     "t": "Distinctio 36",
+     "f": 1
+    },
+    {
+     "id": "p1-d37",
+     "t": "Distinctio 37",
+     "f": 1
+    },
+    {
+     "id": "p1-d38",
+     "t": "Distinctio 38",
+     "f": 1
+    },
+    {
+     "id": "p1-d39",
+     "t": "Distinctio 39",
+     "f": 1
+    },
+    {
+     "id": "p1-d40",
+     "t": "Distinctio 40",
+     "f": 1
+    },
+    {
+     "id": "p1-d41",
+     "t": "Distinctio 41",
+     "f": 1
+    },
+    {
+     "id": "p1-d42",
+     "t": "Distinctio 42",
+     "f": 1
+    },
+    {
+     "id": "p1-d43",
+     "t": "Distinctio 43",
+     "f": 1
+    },
+    {
+     "id": "p1-d44",
+     "t": "Distinctio 44",
+     "f": 1
+    },
+    {
+     "id": "p1-d45",
+     "t": "Distinctio 45",
+     "f": 1
+    },
+    {
+     "id": "p1-d46",
+     "t": "Distinctio 46",
+     "f": 1
+    },
+    {
+     "id": "p1-d47",
+     "t": "Distinctio 47",
+     "f": 1
+    },
+    {
+     "id": "p1-d48",
+     "t": "Distinctio 48",
+     "f": 1
+    },
+    {
+     "id": "p1-d49",
+     "t": "Distinctio 49",
+     "f": 1
+    },
+    {
+     "id": "p1-d50",
+     "t": "Distinctio 50",
+     "f": 1
+    },
+    {
+     "id": "p1-d51",
+     "t": "Distinctio 51",
+     "f": 1
+    },
+    {
+     "id": "p1-d52",
+     "t": "Distinctio 52",
+     "f": 1
+    },
+    {
+     "id": "p1-d53",
+     "t": "Distinctio 53",
+     "f": 1
+    },
+    {
+     "id": "p1-d54",
+     "t": "Distinctio 54",
+     "f": 1
+    },
+    {
+     "id": "p1-d55",
+     "t": "Distinctio 55",
+     "f": 1
+    },
+    {
+     "id": "p1-d56",
+     "t": "Distinctio 56",
+     "f": 1
+    },
+    {
+     "id": "p1-d57",
+     "t": "Distinctio 57",
+     "f": 1
+    },
+    {
+     "id": "p1-d58",
+     "t": "Distinctio 58",
+     "f": 1
+    },
+    {
+     "id": "p1-d59",
+     "t": "Distinctio 59",
+     "f": 1
+    },
+    {
+     "id": "p1-d60",
+     "t": "Distinctio 60",
+     "f": 1
+    },
+    {
+     "id": "p1-d61",
+     "t": "Distinctio 61",
+     "f": 1
+    },
+    {
+     "id": "p1-d62",
+     "t": "Distinctio 62",
+     "f": 1
+    },
+    {
+     "id": "p1-d63",
+     "t": "Distinctio 63",
+     "f": 1
+    },
+    {
+     "id": "p1-d64",
+     "t": "Distinctio 64",
+     "f": 1
+    },
+    {
+     "id": "p1-d65",
+     "t": "Distinctio 65",
+     "f": 1
+    },
+    {
+     "id": "p1-d66",
+     "t": "Distinctio 66",
+     "f": 1
+    },
+    {
+     "id": "p1-d67",
+     "t": "Distinctio 67",
+     "f": 1
+    },
+    {
+     "id": "p1-d68",
+     "t": "Distinctio 68",
+     "f": 1
+    },
+    {
+     "id": "p1-d69",
+     "t": "Distinctio 69",
+     "f": 1
+    },
+    {
+     "id": "p1-d70",
+     "t": "Distinctio 70",
+     "f": 1
+    },
+    {
+     "id": "p1-d71",
+     "t": "Distinctio 71",
+     "f": 1
+    },
+    {
+     "id": "p1-d72",
+     "t": "Distinctio 72",
+     "f": 1
+    },
+    {
+     "id": "p1-d73",
+     "t": "Distinctio 73",
+     "f": 1
+    },
+    {
+     "id": "p1-d74",
+     "t": "Distinctio 74",
+     "f": 1
+    },
+    {
+     "id": "p1-d75",
+     "t": "Distinctio 75",
+     "f": 1
+    },
+    {
+     "id": "p1-d76",
+     "t": "Distinctio 76",
+     "f": 1
+    },
+    {
+     "id": "p1-d77",
+     "t": "Distinctio 77",
+     "f": 1
+    },
+    {
+     "id": "p1-d78",
+     "t": "Distinctio 78",
+     "f": 1
+    },
+    {
+     "id": "p1-d79",
+     "t": "Distinctio 79",
+     "f": 1
+    },
+    {
+     "id": "p1-d80",
+     "t": "Distinctio 80",
+     "f": 1
+    },
+    {
+     "id": "p1-d81",
+     "t": "Distinctio 81",
+     "f": 1
+    },
+    {
+     "id": "p1-d82",
+     "t": "Distinctio 82",
+     "f": 1
+    },
+    {
+     "id": "p1-d83",
+     "t": "Distinctio 83",
+     "f": 1
+    },
+    {
+     "id": "p1-d84",
+     "t": "Distinctio 84",
+     "f": 1
+    },
+    {
+     "id": "p1-d85",
+     "t": "Distinctio 85",
+     "f": 1
+    },
+    {
+     "id": "p1-d86",
+     "t": "Distinctio 86",
+     "f": 1
+    },
+    {
+     "id": "p1-d87",
+     "t": "Distinctio 87",
+     "f": 1
+    },
+    {
+     "id": "p1-d88",
+     "t": "Distinctio 88",
+     "f": 1
+    },
+    {
+     "id": "p1-d89",
+     "t": "Distinctio 89",
+     "f": 1
+    },
+    {
+     "id": "p1-d90",
+     "t": "Distinctio 90",
+     "f": 1
+    },
+    {
+     "id": "p1-d91",
+     "t": "Distinctio 91",
+     "f": 1
+    },
+    {
+     "id": "p1-d92",
+     "t": "Distinctio 92",
+     "f": 1
+    },
+    {
+     "id": "p1-d93",
+     "t": "Distinctio 93",
+     "f": 1
+    },
+    {
+     "id": "p1-d94",
+     "t": "Distinctio 94",
+     "f": 1
+    },
+    {
+     "id": "p1-d95",
+     "t": "Distinctio 95",
+     "f": 1
+    },
+    {
+     "id": "p1-d96",
+     "t": "Distinctio 96",
+     "f": 1
+    },
+    {
+     "id": "p1-d97",
+     "t": "Distinctio 97",
+     "f": 1
+    },
+    {
+     "id": "p1-d98",
+     "t": "Distinctio 98",
+     "f": 1
+    },
+    {
+     "id": "p1-d99",
+     "t": "Distinctio 99",
+     "f": 1
+    },
+    {
+     "id": "p1-d100",
+     "t": "Distinctio 100",
+     "f": 1
+    },
+    {
+     "id": "p1-d101",
+     "t": "Distinctio 101",
+     "f": 1
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "Pars II: Causae 1–36",
+   "units": [
+    {
+     "id": "p2-c1",
+     "t": "Causa 1: facts and questions",
+     "f": 1
+    },
+    {
+     "id": "p2-c1q1",
+     "t": "Causa 1, Quaestio 1",
+     "f": 1
+    },
+    {
+     "id": "p2-c1q2",
+     "t": "Causa 1, Quaestio 2",
+     "f": 1
+    },
+    {
+     "id": "p2-c1q3",
+     "t": "Causa 1, Quaestio 3",
+     "f": 1
+    },
+    {
+     "id": "p2-c1q4",
+     "t": "Causa 1, Quaestio 4",
+     "f": 1
+    },
+    {
+     "id": "p2-c1q5",
+     "t": "Causa 1, Quaestio 5",
+     "f": 1
+    },
+    {
+     "id": "p2-c1q6",
+     "t": "Causa 1, Quaestio 6",
+     "f": 1
+    },
+    {
+     "id": "p2-c1q7",
+     "t": "Causa 1, Quaestio 7",
+     "f": 1
+    },
+    {
+     "id": "p2-c2",
+     "t": "Causa 2: facts and questions",
+     "f": 1
+    },
+    {
+     "id": "p2-c2q1",
+     "t": "Causa 2, Quaestio 1",
+     "f": 1
+    },
+    {
+     "id": "p2-c2q2",
+     "t": "Causa 2, Quaestio 2",
+     "f": 1
+    },
+    {
+     "id": "p2-c2q3",
+     "t": "Causa 2, Quaestio 3",
+     "f": 1
+    },
+    {
+     "id": "p2-c2q5",
+     "t": "Causa 2, Quaestio 5",
+     "f": 1
+    },
+    {
+     "id": "p2-c2q4",
+     "t": "Causa 2, Quaestio 4",
+     "f": 1
+    },
+    {
+     "id": "p2-c2q6",
+     "t": "Causa 2, Quaestio 6",
+     "f": 1
+    },
+    {
+     "id": "p2-c2q7",
+     "t": "Causa 2, Quaestio 7",
+     "f": 1
+    },
+    {
+     "id": "p2-c2q8",
+     "t": "Causa 2, Quaestio 8",
+     "f": 1
+    },
+    {
+     "id": "p2-c3",
+     "t": "Causa 3: facts and questions",
+     "f": 1
+    },
+    {
+     "id": "p2-c3q1",
+     "t": "Causa 3, Quaestio 1",
+     "f": 1
+    },
+    {
+     "id": "p2-c3q2",
+     "t": "Causa 3, Quaestio 2",
+     "f": 1
+    },
+    {
+     "id": "p2-c3q3",
+     "t": "Causa 3, Quaestio 3",
+     "f": 1
+    },
+    {
+     "id": "p2-c3q4",
+     "t": "Causa 3, Quaestio 4",
+     "f": 1
+    },
+    {
+     "id": "p2-c3q5",
+     "t": "Causa 3, Quaestio 5",
+     "f": 1
+    },
+    {
+     "id": "p2-c3q6",
+     "t": "Causa 3, Quaestio 6",
+     "f": 1
+    },
+    {
+     "id": "p2-c3q7",
+     "t": "Causa 3, Quaestio 7",
+     "f": 1
+    },
+    {
+     "id": "p2-c3q8",
+     "t": "Causa 3, Quaestio 8",
+     "f": 1
+    },
+    {
+     "id": "p2-c3q9",
+     "t": "Causa 3, Quaestio 9",
+     "f": 1
+    },
+    {
+     "id": "p2-c3q10",
+     "t": "Causa 3, Quaestio 10",
+     "f": 1
+    },
+    {
+     "id": "p2-c3q11",
+     "t": "Causa 3, Quaestio 11",
+     "f": 1
+    },
+    {
+     "id": "p2-c4",
+     "t": "Causa 4: facts and questions",
+     "f": 1
+    },
+    {
+     "id": "p2-c4q1",
+     "t": "Causa 4, Quaestio 1",
+     "f": 1
+    },
+    {
+     "id": "p2-c4q4",
+     "t": "Causa 4, Quaestio 4",
+     "f": 1
+    },
+    {
+     "id": "p2-c4q5",
+     "t": "Causa 4, Quaestio 5",
+     "f": 1
+    },
+    {
+     "id": "p2-c4q6",
+     "t": "Causa 4, Quaestio 6",
+     "f": 1
+    },
+    {
+     "id": "p2-c5",
+     "t": "Causa 5: facts and questions",
+     "f": 1
+    },
+    {
+     "id": "p2-c5q1",
+     "t": "Causa 5, Quaestio 1",
+     "f": 1
+    },
+    {
+     "id": "p2-c5q2",
+     "t": "Causa 5, Quaestio 2",
+     "f": 1
+    },
+    {
+     "id": "p2-c5q3",
+     "t": "Causa 5, Quaestio 3",
+     "f": 1
+    },
+    {
+     "id": "p2-c5q4",
+     "t": "Causa 5, Quaestio 4",
+     "f": 1
+    },
+    {
+     "id": "p2-c5q5",
+     "t": "Causa 5, Quaestio 5",
+     "f": 1
+    },
+    {
+     "id": "p2-c5q6",
+     "t": "Causa 5, Quaestio 6",
+     "f": 1
+    },
+    {
+     "id": "p2-c6",
+     "t": "Causa 6: facts and questions",
+     "f": 1
+    },
+    {
+     "id": "p2-c6q1",
+     "t": "Causa 6, Quaestio 1",
+     "f": 1
+    },
+    {
+     "id": "p2-c6q2",
+     "t": "Causa 6, Quaestio 2",
+     "f": 1
+    },
+    {
+     "id": "p2-c6q3",
+     "t": "Causa 6, Quaestio 3",
+     "f": 1
+    },
+    {
+     "id": "p2-c6q4",
+     "t": "Causa 6, Quaestio 4",
+     "f": 1
+    },
+    {
+     "id": "p2-c6q5",
+     "t": "Causa 6, Quaestio 5",
+     "f": 1
+    },
+    {
+     "id": "p2-c7",
+     "t": "Causa 7: facts and questions",
+     "f": 1
+    },
+    {
+     "id": "p2-c7q1",
+     "t": "Causa 7, Quaestio 1",
+     "f": 1
+    },
+    {
+     "id": "p2-c7q2",
+     "t": "Causa 7, Quaestio 2",
+     "f": 1
+    },
+    {
+     "id": "p2-c8",
+     "t": "Causa 8: facts and questions",
+     "f": 1
+    },
+    {
+     "id": "p2-c8q1",
+     "t": "Causa 8, Quaestio 1",
+     "f": 1
+    },
+    {
+     "id": "p2-c8q2",
+     "t": "Causa 8, Quaestio 2",
+     "f": 1
+    },
+    {
+     "id": "p2-c8q3",
+     "t": "Causa 8, Quaestio 3",
+     "f": 1
+    },
+    {
+     "id": "p2-c8q4",
+     "t": "Causa 8, Quaestio 4",
+     "f": 1
+    },
+    {
+     "id": "p2-c8q5",
+     "t": "Causa 8, Quaestio 5",
+     "f": 1
+    },
+    {
+     "id": "p2-c9",
+     "t": "Causa 9: facts and questions",
+     "f": 1
+    },
+    {
+     "id": "p2-c9q1",
+     "t": "Causa 9, Quaestio 1",
+     "f": 1
+    },
+    {
+     "id": "p2-c9q2",
+     "t": "Causa 9, Quaestio 2",
+     "f": 1
+    },
+    {
+     "id": "p2-c9q3",
+     "t": "Causa 9, Quaestio 3",
+     "f": 1
+    },
+    {
+     "id": "p2-c10",
+     "t": "Causa 10: facts and questions",
+     "f": 1
+    },
+    {
+     "id": "p2-c10q1",
+     "t": "Causa 10, Quaestio 1",
+     "f": 1
+    },
+    {
+     "id": "p2-c10q2",
+     "t": "Causa 10, Quaestio 2",
+     "f": 1
+    },
+    {
+     "id": "p2-c10q3",
+     "t": "Causa 10, Quaestio 3",
+     "f": 2
+    },
+    {
+     "id": "p2-c11",
+     "t": "Causa 11: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c11q1",
+     "t": "Causa 11, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c11q2",
+     "t": "Causa 11, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c11q3",
+     "t": "Causa 11, Quaestio 3",
+     "f": 2
+    },
+    {
+     "id": "p2-c12",
+     "t": "Causa 12: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c12q1",
+     "t": "Causa 12, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c12q2",
+     "t": "Causa 12, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c12q3",
+     "t": "Causa 12, Quaestio 3",
+     "f": 2
+    },
+    {
+     "id": "p2-c12q4",
+     "t": "Causa 12, Quaestio 4",
+     "f": 2
+    },
+    {
+     "id": "p2-c12q5",
+     "t": "Causa 12, Quaestio 5",
+     "f": 2
+    },
+    {
+     "id": "p2-c13",
+     "t": "Causa 13: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c13q1",
+     "t": "Causa 13, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c13q2",
+     "t": "Causa 13, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c14",
+     "t": "Causa 14: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c14q1",
+     "t": "Causa 14, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c14q2",
+     "t": "Causa 14, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c14q3",
+     "t": "Causa 14, Quaestio 3",
+     "f": 2
+    },
+    {
+     "id": "p2-c14q4",
+     "t": "Causa 14, Quaestio 4",
+     "f": 2
+    },
+    {
+     "id": "p2-c14q5",
+     "t": "Causa 14, Quaestio 5",
+     "f": 2
+    },
+    {
+     "id": "p2-c14q6",
+     "t": "Causa 14, Quaestio 6",
+     "f": 2
+    },
+    {
+     "id": "p2-c15",
+     "t": "Causa 15: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c15q1",
+     "t": "Causa 15, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c15q2",
+     "t": "Causa 15, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c15q3",
+     "t": "Causa 15, Quaestio 3",
+     "f": 2
+    },
+    {
+     "id": "p2-c15q4",
+     "t": "Causa 15, Quaestio 4",
+     "f": 2
+    },
+    {
+     "id": "p2-c15q5",
+     "t": "Causa 15, Quaestio 5",
+     "f": 2
+    },
+    {
+     "id": "p2-c15q6",
+     "t": "Causa 15, Quaestio 6",
+     "f": 2
+    },
+    {
+     "id": "p2-c15q7",
+     "t": "Causa 15, Quaestio 7",
+     "f": 2
+    },
+    {
+     "id": "p2-c15q8",
+     "t": "Causa 15, Quaestio 8",
+     "f": 2
+    },
+    {
+     "id": "p2-c16",
+     "t": "Causa 16: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c16q1",
+     "t": "Causa 16, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c16q2",
+     "t": "Causa 16, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c16q3",
+     "t": "Causa 16, Quaestio 3",
+     "f": 2
+    },
+    {
+     "id": "p2-c16q4",
+     "t": "Causa 16, Quaestio 4",
+     "f": 2
+    },
+    {
+     "id": "p2-c16q6",
+     "t": "Causa 16, Quaestio 6",
+     "f": 2
+    },
+    {
+     "id": "p2-c16q7",
+     "t": "Causa 16, Quaestio 7",
+     "f": 2
+    },
+    {
+     "id": "p2-c17",
+     "t": "Causa 17: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c17q1",
+     "t": "Causa 17, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c17q2",
+     "t": "Causa 17, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c17q3",
+     "t": "Causa 17, Quaestio 3",
+     "f": 2
+    },
+    {
+     "id": "p2-c17q4",
+     "t": "Causa 17, Quaestio 4",
+     "f": 2
+    },
+    {
+     "id": "p2-c18",
+     "t": "Causa 18: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c18q1",
+     "t": "Causa 18, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c18q2",
+     "t": "Causa 18, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c19",
+     "t": "Causa 19: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c19q1",
+     "t": "Causa 19, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c19q2",
+     "t": "Causa 19, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c19q3",
+     "t": "Causa 19, Quaestio 3",
+     "f": 2
+    },
+    {
+     "id": "p2-c20",
+     "t": "Causa 20: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c20q1",
+     "t": "Causa 20, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c20q2",
+     "t": "Causa 20, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c20q3",
+     "t": "Causa 20, Quaestio 3",
+     "f": 2
+    },
+    {
+     "id": "p2-c20q4",
+     "t": "Causa 20, Quaestio 4",
+     "f": 2
+    },
+    {
+     "id": "p2-c21",
+     "t": "Causa 21: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c21q1",
+     "t": "Causa 21, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c21q2",
+     "t": "Causa 21, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c21q3",
+     "t": "Causa 21, Quaestio 3",
+     "f": 2
+    },
+    {
+     "id": "p2-c21q4",
+     "t": "Causa 21, Quaestio 4",
+     "f": 2
+    },
+    {
+     "id": "p2-c21q5",
+     "t": "Causa 21, Quaestio 5",
+     "f": 2
+    },
+    {
+     "id": "p2-c22",
+     "t": "Causa 22: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c22q1",
+     "t": "Causa 22, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c22q2",
+     "t": "Causa 22, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c22q3",
+     "t": "Causa 22, Quaestio 3",
+     "f": 2
+    },
+    {
+     "id": "p2-c22q4",
+     "t": "Causa 22, Quaestio 4",
+     "f": 2
+    },
+    {
+     "id": "p2-c22q5",
+     "t": "Causa 22, Quaestio 5",
+     "f": 2
+    },
+    {
+     "id": "p2-c23",
+     "t": "Causa 23: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c23q1",
+     "t": "Causa 23, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c23q2",
+     "t": "Causa 23, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c23q3",
+     "t": "Causa 23, Quaestio 3",
+     "f": 2
+    },
+    {
+     "id": "p2-c23q4",
+     "t": "Causa 23, Quaestio 4",
+     "f": 2
+    },
+    {
+     "id": "p2-c23q5",
+     "t": "Causa 23, Quaestio 5",
+     "f": 2
+    },
+    {
+     "id": "p2-c23q6",
+     "t": "Causa 23, Quaestio 6",
+     "f": 2
+    },
+    {
+     "id": "p2-c23q7",
+     "t": "Causa 23, Quaestio 7",
+     "f": 2
+    },
+    {
+     "id": "p2-c23q8",
+     "t": "Causa 23, Quaestio 8",
+     "f": 2
+    },
+    {
+     "id": "p2-c24",
+     "t": "Causa 24: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c24q1",
+     "t": "Causa 24, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c24q2",
+     "t": "Causa 24, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c24q3",
+     "t": "Causa 24, Quaestio 3",
+     "f": 2
+    },
+    {
+     "id": "p2-c25",
+     "t": "Causa 25: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c25q1",
+     "t": "Causa 25, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c25q2",
+     "t": "Causa 25, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c26",
+     "t": "Causa 26: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c26q1",
+     "t": "Causa 26, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c26q2",
+     "t": "Causa 26, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c26q5",
+     "t": "Causa 26, Quaestio 5",
+     "f": 2
+    },
+    {
+     "id": "p2-c26q6",
+     "t": "Causa 26, Quaestio 6",
+     "f": 2
+    },
+    {
+     "id": "p2-c26q7",
+     "t": "Causa 26, Quaestio 7",
+     "f": 2
+    },
+    {
+     "id": "p2-c27",
+     "t": "Causa 27: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c27q1",
+     "t": "Causa 27, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c27q2",
+     "t": "Causa 27, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c28",
+     "t": "Causa 28: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c28q1",
+     "t": "Causa 28, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c28q2",
+     "t": "Causa 28, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c28q3",
+     "t": "Causa 28, Quaestio 3",
+     "f": 2
+    },
+    {
+     "id": "p2-c29",
+     "t": "Causa 29: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c29q1",
+     "t": "Causa 29, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c29q2",
+     "t": "Causa 29, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c30",
+     "t": "Causa 30: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c30q1",
+     "t": "Causa 30, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c30q2",
+     "t": "Causa 30, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c30q3",
+     "t": "Causa 30, Quaestio 3",
+     "f": 2
+    },
+    {
+     "id": "p2-c30q4",
+     "t": "Causa 30, Quaestio 4",
+     "f": 2
+    },
+    {
+     "id": "p2-c30q5",
+     "t": "Causa 30, Quaestio 5",
+     "f": 2
+    },
+    {
+     "id": "p2-c31",
+     "t": "Causa 31: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c31q1",
+     "t": "Causa 31, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c31q2",
+     "t": "Causa 31, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c31q3",
+     "t": "Causa 31, Quaestio 3",
+     "f": 2
+    },
+    {
+     "id": "p2-c32",
+     "t": "Causa 32: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c32q1",
+     "t": "Causa 32, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c32q2",
+     "t": "Causa 32, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c32q3",
+     "t": "Causa 32, Quaestio 3",
+     "f": 2
+    },
+    {
+     "id": "p2-c32q4",
+     "t": "Causa 32, Quaestio 4",
+     "f": 2
+    },
+    {
+     "id": "p2-c32q5",
+     "t": "Causa 32, Quaestio 5",
+     "f": 2
+    },
+    {
+     "id": "p2-c32q6",
+     "t": "Causa 32, Quaestio 6",
+     "f": 2
+    },
+    {
+     "id": "p2-c32q7",
+     "t": "Causa 32, Quaestio 7",
+     "f": 2
+    },
+    {
+     "id": "p2-c32q8",
+     "t": "Causa 32, Quaestio 8",
+     "f": 2
+    },
+    {
+     "id": "p2-c33",
+     "t": "Causa 33: facts and questions",
+     "f": 2
+    },
+    {
+     "id": "p2-c33q1",
+     "t": "Causa 33, Quaestio 1",
+     "f": 2
+    },
+    {
+     "id": "p2-c33q2",
+     "t": "Causa 33, Quaestio 2",
+     "f": 2
+    },
+    {
+     "id": "p2-c33q3",
+     "t": "Causa 33, Quaestio 3",
+     "f": 3
+    },
+    {
+     "id": "p2-c33q4",
+     "t": "Causa 33, Quaestio 4",
+     "f": 3
+    },
+    {
+     "id": "p2-c33q5",
+     "t": "Causa 33, Quaestio 5",
+     "f": 3
+    },
+    {
+     "id": "p2-c34",
+     "t": "Causa 34: facts and questions",
+     "f": 3
+    },
+    {
+     "id": "p2-c35",
+     "t": "Causa 35: facts and questions",
+     "f": 3
+    },
+    {
+     "id": "p2-c35q1",
+     "t": "Causa 35, Quaestio 1",
+     "f": 3
+    },
+    {
+     "id": "p2-c35q4",
+     "t": "Causa 35, Quaestio 4",
+     "f": 3
+    },
+    {
+     "id": "p2-c35q5",
+     "t": "Causa 35, Quaestio 5",
+     "f": 3
+    },
+    {
+     "id": "p2-c35q6",
+     "t": "Causa 35, Quaestio 6",
+     "f": 3
+    },
+    {
+     "id": "p2-c35q7",
+     "t": "Causa 35, Quaestio 7",
+     "f": 3
+    },
+    {
+     "id": "p2-c35q8",
+     "t": "Causa 35, Quaestio 8",
+     "f": 3
+    },
+    {
+     "id": "p2-c35q9",
+     "t": "Causa 35, Quaestio 9",
+     "f": 3
+    },
+    {
+     "id": "p2-c35q10",
+     "t": "Causa 35, Quaestio 10",
+     "f": 3
+    },
+    {
+     "id": "p2-c36",
+     "t": "Causa 36: facts and questions",
+     "f": 3
+    },
+    {
+     "id": "p2-c36q1",
+     "t": "Causa 36, Quaestio 1",
+     "f": 3
+    },
+    {
+     "id": "p2-c36q2",
+     "t": "Causa 36, Quaestio 2",
+     "f": 3
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "Pars III: De consecratione",
+   "units": [
+    {
+     "id": "p3-d1",
+     "t": "Distinctio 1",
+     "f": 3
+    },
+    {
+     "id": "p3-d2",
+     "t": "Distinctio 2",
+     "f": 3
+    },
+    {
+     "id": "p3-d3",
+     "t": "Distinctio 3",
+     "f": 3
+    },
+    {
+     "id": "p3-d4",
+     "t": "Distinctio 4",
+     "f": 3
+    },
+    {
+     "id": "p3-d5",
+     "t": "Distinctio 5",
+     "f": 3
+    }
+   ]
+  }
+ ]
+}

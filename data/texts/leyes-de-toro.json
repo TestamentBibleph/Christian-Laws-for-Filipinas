@@ -1,0 +1,448 @@
+{
+ "id": "leyes-de-toro",
+ "title": "Leyes de Toro",
+ "date": "1505",
+ "kind": "Surviving text",
+ "status": "text",
+ "lang": "es",
+ "summary": "Eighty-three laws issued by the Cortes of Toro to settle conflicts between the older sources and to reform family and inheritance law.",
+ "source": {
+  "edition": "Quaderno de las leyes y nuevas decisiones hechas en Toro (1505). According to the site owner, the file is a transcription of the 1544 Salamanca edition printed by Juan de Junta (27 April 1544), digitised by the Robbins Collection, University of California, Berkeley, School of Law.",
+  "urls": []
+ },
+ "notes": "The author of the transcription is not stated. The owner describes it as keeping the original spelling, but the file uses modernised spelling, and its headings were added by whoever prepared it. Check it against the Robbins scan before quoting it. Ley 84 in the file is the final publication clause.",
+ "quality": "transcribed",
+ "parts": [
+  {
+   "id": "leyes",
+   "title": "Leyes de Toro (83 leyes)",
+   "units": [
+    {
+     "id": "leyes-s0",
+     "t": "Preámbulo",
+     "f": 1
+    },
+    {
+     "id": "leyes-s1",
+     "t": "Ley 1",
+     "f": 1
+    },
+    {
+     "id": "leyes-s2",
+     "t": "Ley 2",
+     "f": 1
+    },
+    {
+     "id": "leyes-s3",
+     "t": "Ley 3",
+     "f": 1
+    },
+    {
+     "id": "leyes-s4",
+     "t": "Ley 4",
+     "f": 1
+    },
+    {
+     "id": "leyes-s5",
+     "t": "Ley 5",
+     "f": 1
+    },
+    {
+     "id": "leyes-s6",
+     "t": "Ley 6",
+     "f": 1
+    },
+    {
+     "id": "leyes-s7",
+     "t": "Ley 7",
+     "f": 1
+    },
+    {
+     "id": "leyes-s8",
+     "t": "Ley 8",
+     "f": 1
+    },
+    {
+     "id": "leyes-s9",
+     "t": "Ley 9",
+     "f": 1
+    },
+    {
+     "id": "leyes-s10",
+     "t": "Ley 10",
+     "f": 1
+    },
+    {
+     "id": "leyes-s11",
+     "t": "Ley 11",
+     "f": 1
+    },
+    {
+     "id": "leyes-s12",
+     "t": "Ley 12",
+     "f": 1
+    },
+    {
+     "id": "leyes-s13",
+     "t": "Ley 13",
+     "f": 1
+    },
+    {
+     "id": "leyes-s14",
+     "t": "Ley 14",
+     "f": 1
+    },
+    {
+     "id": "leyes-s15",
+     "t": "Ley 15",
+     "f": 1
+    },
+    {
+     "id": "leyes-s16",
+     "t": "Ley 16",
+     "f": 1
+    },
+    {
+     "id": "leyes-s17",
+     "t": "Ley 17",
+     "f": 1
+    },
+    {
+     "id": "leyes-s18",
+     "t": "Ley 18",
+     "f": 1
+    },
+    {
+     "id": "leyes-s19",
+     "t": "Ley 19",
+     "f": 1
+    },
+    {
+     "id": "leyes-s20",
+     "t": "Ley 20",
+     "f": 1
+    },
+    {
+     "id": "leyes-s21",
+     "t": "Ley 21",
+     "f": 1
+    },
+    {
+     "id": "leyes-s22",
+     "t": "Ley 22",
+     "f": 1
+    },
+    {
+     "id": "leyes-s23",
+     "t": "Ley 23",
+     "f": 1
+    },
+    {
+     "id": "leyes-s24",
+     "t": "Ley 24",
+     "f": 1
+    },
+    {
+     "id": "leyes-s25",
+     "t": "Ley 25",
+     "f": 1
+    },
+    {
+     "id": "leyes-s26",
+     "t": "Ley 26",
+     "f": 1
+    },
+    {
+     "id": "leyes-s27",
+     "t": "Ley 27",
+     "f": 1
+    },
+    {
+     "id": "leyes-s28",
+     "t": "Ley 28",
+     "f": 1
+    },
+    {
+     "id": "leyes-s29",
+     "t": "Ley 29",
+     "f": 1
+    },
+    {
+     "id": "leyes-s30",
+     "t": "Ley 30",
+     "f": 1
+    },
+    {
+     "id": "leyes-s31",
+     "t": "Ley 31",
+     "f": 1
+    },
+    {
+     "id": "leyes-s32",
+     "t": "Ley 32",
+     "f": 1
+    },
+    {
+     "id": "leyes-s33",
+     "t": "Ley 33",
+     "f": 1
+    },
+    {
+     "id": "leyes-s34",
+     "t": "Ley 34",
+     "f": 1
+    },
+    {
+     "id": "leyes-s35",
+     "t": "Ley 35",
+     "f": 1
+    },
+    {
+     "id": "leyes-s36",
+     "t": "Ley 36",
+     "f": 1
+    },
+    {
+     "id": "leyes-s37",
+     "t": "Ley 37",
+     "f": 1
+    },
+    {
+     "id": "leyes-s38",
+     "t": "Ley 38",
+     "f": 1
+    },
+    {
+     "id": "leyes-s39",
+     "t": "Ley 39",
+     "f": 1
+    },
+    {
+     "id": "leyes-s40",
+     "t": "Ley 40",
+     "f": 1
+    },
+    {
+     "id": "leyes-s41",
+     "t": "Ley 41",
+     "f": 1
+    },
+    {
+     "id": "leyes-s42",
+     "t": "Ley 42",
+     "f": 1
+    },
+    {
+     "id": "leyes-s43",
+     "t": "Ley 43",
+     "f": 1
+    },
+    {
+     "id": "leyes-s44",
+     "t": "Ley 44",
+     "f": 1
+    },
+    {
+     "id": "leyes-s45",
+     "t": "Ley 45",
+     "f": 1
+    },
+    {
+     "id": "leyes-s46",
+     "t": "Ley 46",
+     "f": 1
+    },
+    {
+     "id": "leyes-s47",
+     "t": "Ley 47",
+     "f": 1
+    },
+    {
+     "id": "leyes-s48",
+     "t": "Ley 48",
+     "f": 1
+    },
+    {
+     "id": "leyes-s49",
+     "t": "Ley 49",
+     "f": 1
+    },
+    {
+     "id": "leyes-s50",
+     "t": "Ley 50",
+     "f": 1
+    },
+    {
+     "id": "leyes-s51",
+     "t": "Ley 51",
+     "f": 1
+    },
+    {
+     "id": "leyes-s52",
+     "t": "Ley 52",
+     "f": 1
+    },
+    {
+     "id": "leyes-s53",
+     "t": "Ley 53",
+     "f": 1
+    },
+    {
+     "id": "leyes-s54",
+     "t": "Ley 54",
+     "f": 1
+    },
+    {
+     "id": "leyes-s55",
+     "t": "Ley 55",
+     "f": 1
+    },
+    {
+     "id": "leyes-s56",
+     "t": "Ley 56",
+     "f": 1
+    },
+    {
+     "id": "leyes-s57",
+     "t": "Ley 57",
+     "f": 1
+    },
+    {
+     "id": "leyes-s58",
+     "t": "Ley 58",
+     "f": 1
+    },
+    {
+     "id": "leyes-s59",
+     "t": "Ley 59",
+     "f": 1
+    },
+    {
+     "id": "leyes-s60",
+     "t": "Ley 60",
+     "f": 1
+    },
+    {
+     "id": "leyes-s61",
+     "t": "Ley 61",
+     "f": 1
+    },
+    {
+     "id": "leyes-s62",
+     "t": "Ley 62",
+     "f": 1
+    },
+    {
+     "id": "leyes-s63",
+     "t": "Ley 63",
+     "f": 1
+    },
+    {
+     "id": "leyes-s64",
+     "t": "Ley 64",
+     "f": 1
+    },
+    {
+     "id": "leyes-s65",
+     "t": "Ley 65",
+     "f": 1
+    },
+    {
+     "id": "leyes-s66",
+     "t": "Ley 66",
+     "f": 1
+    },
+    {
+     "id": "leyes-s67",
+     "t": "Ley 67",
+     "f": 1
+    },
+    {
+     "id": "leyes-s68",
+     "t": "Ley 68",
+     "f": 1
+    },
+    {
+     "id": "leyes-s69",
+     "t": "Ley 69",
+     "f": 1
+    },
+    {
+     "id": "leyes-s70",
+     "t": "Ley 70",
+     "f": 1
+    },
+    {
+     "id": "leyes-s71",
+     "t": "Ley 71",
+     "f": 1
+    },
+    {
+     "id": "leyes-s72",
+     "t": "Ley 72",
+     "f": 1
+    },
+    {
+     "id": "leyes-s73",
+     "t": "Ley 73",
+     "f": 1
+    },
+    {
+     "id": "leyes-s74",
+     "t": "Ley 74",
+     "f": 1
+    },
+    {
+     "id": "leyes-s75",
+     "t": "Ley 75",
+     "f": 1
+    },
+    {
+     "id": "leyes-s76",
+     "t": "Ley 76",
+     "f": 1
+    },
+    {
+     "id": "leyes-s77",
+     "t": "Ley 77",
+     "f": 1
+    },
+    {
+     "id": "leyes-s78",
+     "t": "Ley 78",
+     "f": 1
+    },
+    {
+     "id": "leyes-s79",
+     "t": "Ley 79",
+     "f": 1
+    },
+    {
+     "id": "leyes-s80",
+     "t": "Ley 80",
+     "f": 1
+    },
+    {
+     "id": "leyes-s81",
+     "t": "Ley 81",
+     "f": 1
+    },
+    {
+     "id": "leyes-s82",
+     "t": "Ley 82",
+     "f": 1
+    },
+    {
+     "id": "leyes-s83",
+     "t": "Ley 83",
+     "f": 1
+    },
+    {
+     "id": "leyes-s84",
+     "t": "Cláusula final y publicación",
+     "f": 1
+    }
+   ]
+  }
+ ]
+}

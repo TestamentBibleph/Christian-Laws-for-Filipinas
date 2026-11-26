@@ -1,0 +1,116 @@
+{
+ "groups": [
+  {
+   "id": "a",
+   "title": "Canon Law: Gratian’s Decretum",
+   "short": "Canon Law",
+   "sub": "Concordia discordantium canonum, c. 1140–1150",
+   "texts": [
+    "decretum-gratiani"
+   ]
+  },
+  {
+   "id": "b",
+   "title": "Spanish Legal Tradition",
+   "short": "Spanish Tradition",
+   "sub": "Castilian and Spanish imperial law, from the thirteenth to the nineteenth century. The main text is Castilian.",
+   "texts": [
+    "siete-partidas",
+    "leyes-de-toro",
+    "liber-iudiciorum",
+    "fuero-real",
+    "ordenamiento-de-alcala",
+    "leyes-de-burgos",
+    "nueva-recopilacion",
+    "leyes-nuevas",
+    "recopilacion-de-indias",
+    "novisima-recopilacion",
+    "patronato-real-filipinas",
+    "codigo-penal-1870",
+    "codigo-civil-1889"
+   ]
+  }
+ ],
+ "glossary": [
+  [
+   "Dictum Gratiani",
+   "Gratian’s own comment, set between the canons he collects."
+  ],
+  [
+   "Canon",
+   "A rule quoted by Gratian from a council, a pope or a Church Father."
+  ],
+  [
+   "Palea",
+   "A later addition to the Decretum, not written by Gratian."
+  ],
+  [
+   "Distinctio",
+   "A numbered division of Part I of the Decretum."
+  ],
+  [
+   "Causa",
+   "A model case in Part II of the Decretum, divided into quaestiones."
+  ],
+  [
+   "Quaestio",
+   "A question raised by a causa."
+  ],
+  [
+   "Fuero",
+   "A charter or body of local or municipal law in the Spanish kingdoms."
+  ],
+  [
+   "Ordenamiento",
+   "A royal law enacted with the Cortes."
+  ],
+  [
+   "Recopilación",
+   "An official compilation of earlier laws."
+  ],
+  [
+   "Real cédula",
+   "A royal order or decree, often sent to a colony."
+  ],
+  [
+   "Pragmática",
+   "A royal decree with the force of law."
+  ],
+  [
+   "Cortes",
+   "The assembly of the estates of a Spanish kingdom."
+  ],
+  [
+   "Real Patronato",
+   "The Crown’s rights over Church appointments and affairs in its territories."
+  ],
+  [
+   "Partida",
+   "One of the seven parts of Alfonso X’s code."
+  ],
+  [
+   "Mayorazgo",
+   "An entailed estate passing to a single heir."
+  ],
+  [
+   "Encomienda",
+   "A grant of Indian labour and tribute to a Spanish colonist."
+  ],
+  [
+   "Repartimiento",
+   "The assignment of Indians to colonists for labour or tribute."
+  ],
+  [
+   "Audiencia",
+   "A royal high court that also governed a territory in the Indies."
+  ],
+  [
+   "Visitador",
+   "An official who inspected the treatment of the Indians or the conduct of officials."
+  ],
+  [
+   "Reducción",
+   "The resettlement of Indians into towns near the Spaniards."
+  ]
+ ]
+}

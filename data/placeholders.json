@@ -1,0 +1,58 @@
+[
+ {
+  "title": "Liber Iudiciorum, Latin text",
+  "group": "b",
+  "needs": "A Latin text for the twelve books",
+  "reason": "Planned for a later version.",
+  "lookAt": "Zeumer, MGH Leges nationum Germanicarum I (1902), on the Internet Archive"
+ },
+ {
+  "title": "Fuero Real",
+  "group": "b",
+  "needs": "The text of the four books",
+  "reason": "Planned for a later version.",
+  "lookAt": "Real Academia de la Historia edition of 1836"
+ },
+ {
+  "title": "Novísima Recopilación (1805)",
+  "group": "b",
+  "needs": "A scan of the 1805 edition",
+  "reason": "No file has been supplied yet.",
+  "lookAt": "Cervantes Virtual, Biblioteca Digital Hispánica"
+ },
+ {
+  "title": "Patronato Real, Philippine cédulas",
+  "group": "b",
+  "needs": "Source volumes and a plan for the anthology",
+  "reason": "No file has been supplied yet.",
+  "lookAt": "Colección de documentos inéditos de Ultramar (Project Gutenberg)"
+ },
+ {
+  "title": "Civil Code, original 1889 text",
+  "group": "b",
+  "needs": "The Gaceta de Madrid text of 25 July 1889",
+  "reason": "The site now holds the amended consolidated text.",
+  "lookAt": "BOE Gaceta archive"
+ },
+ {
+  "title": "Nueva Recopilación, 1567 original",
+  "group": "b",
+  "needs": "A scan of the 1567 print",
+  "reason": "The site holds the 1775 reprint.",
+  "lookAt": "Biblioteca Digital Hispánica"
+ },
+ {
+  "title": "Leyes de Toro, check against the scan",
+  "group": "b",
+  "needs": "A comparison with the Robbins Collection scan of the 1544 edition",
+  "reason": "The file uses modernised spelling, not the original spelling.",
+  "lookAt": "Robbins Collection, UC Berkeley School of Law"
+ },
+ {
+  "title": "Corrected text for the OCR works",
+  "group": "b",
+  "needs": "Proofreading against the scans",
+  "reason": "The Partidas, Alcalá, Nueva Recopilación, Indias and Penal Code are uncorrected OCR.",
+  "lookAt": "A volunteer proofreading pass"
+ }
+]

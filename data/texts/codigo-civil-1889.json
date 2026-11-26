@@ -1,0 +1,262 @@
+{
+ "id": "codigo-civil-1889",
+ "title": "Spanish Civil Code of 1889 (consolidated text)",
+ "date": "1889; text as amended",
+ "kind": "Surviving text",
+ "status": "text",
+ "lang": "es",
+ "summary": "Spain’s civil code, published by royal decree of 24 July 1889. This is the current consolidated text with later amendments, not the original 1889 wording.",
+ "source": {
+  "edition": "Código Civil, consolidated text from the Boletín Oficial del Estado (BOE-A-1889-4763), supplied by the site owner.",
+  "urls": [
+   {
+    "label": "BOE: original text as published 25/07/1889",
+    "url": "https://www.boe.es/eli/es/rd/1889/07/24/(1)/con/18890725"
+   }
+  ]
+ },
+ "notes": "Official legislation is not subject to copyright in Spain. The BOE says its consolidated text is informational only, so check the official version before relying on it. The original 1889 wording is still to be added.",
+ "quality": "clean",
+ "parts": [
+  {
+   "id": "l0",
+   "title": "Título preliminar",
+   "units": [
+    {
+     "id": "l0-tpreliminar",
+     "t": "Título preliminar: De las normas jurídicas, su aplicación y eficacia",
+     "f": 1
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "title": "Libro 1",
+   "units": [
+    {
+     "id": "l1-t1",
+     "t": "Título 1: De los españoles y extranjeros",
+     "f": 1
+    },
+    {
+     "id": "l1-t2",
+     "t": "Título 2: Del nacimiento y de la extinción de la personalidad civil",
+     "f": 1
+    },
+    {
+     "id": "l1-t3",
+     "t": "Título 3: Del domicilio",
+     "f": 1
+    },
+    {
+     "id": "l1-t4",
+     "t": "Título 4: Del matrimonio",
+     "f": 1
+    },
+    {
+     "id": "l1-t5",
+     "t": "Título 5: De la paternidad y filiación",
+     "f": 1
+    },
+    {
+     "id": "l1-t6",
+     "t": "Título 6: De los alimentos entre parientes",
+     "f": 1
+    },
+    {
+     "id": "l1-t7",
+     "t": "Título 7: De las relaciones paterno-filiales",
+     "f": 1
+    },
+    {
+     "id": "l1-t8",
+     "t": "Título 8: De la ausencia",
+     "f": 1
+    },
+    {
+     "id": "l1-t9",
+     "t": "Título 9: De la tutela y de la guarda de los menores",
+     "f": 1
+    },
+    {
+     "id": "l1-t10",
+     "t": "Título 10: De la mayor edad y de la emancipación",
+     "f": 1
+    },
+    {
+     "id": "l1-t11",
+     "t": "Título 11: De las medidas de apoyo a las personas con discapacidad para el ejercicio de",
+     "f": 1
+    },
+    {
+     "id": "l1-t12",
+     "t": "Título 12: Disposiciones comunes",
+     "f": 1
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "title": "Libro 2",
+   "units": [
+    {
+     "id": "l2-t1",
+     "t": "Título 1: De la clasificación de los animales y de los bienes",
+     "f": 1
+    },
+    {
+     "id": "l2-t2",
+     "t": "Título 2: De la propiedad",
+     "f": 1
+    },
+    {
+     "id": "l2-t3",
+     "t": "Título 3: De la comunidad de bienes",
+     "f": 1
+    },
+    {
+     "id": "l2-t4",
+     "t": "Título 4: De algunas propiedades especiales",
+     "f": 1
+    },
+    {
+     "id": "l2-t5",
+     "t": "Título 5: De la posesión",
+     "f": 1
+    },
+    {
+     "id": "l2-t6",
+     "t": "Título 6: Del usufructo, del uso y de la habitación",
+     "f": 1
+    },
+    {
+     "id": "l2-t7",
+     "t": "Título 7: De las servidumbres",
+     "f": 1
+    },
+    {
+     "id": "l2-t8",
+     "t": "Título 8: Del Registro de la Propiedad",
+     "f": 1
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "title": "Libro 3",
+   "units": [
+    {
+     "id": "l3-t1",
+     "t": "Título 1: De la ocupación",
+     "f": 1
+    },
+    {
+     "id": "l3-t2",
+     "t": "Título 2: De la donación",
+     "f": 1
+    },
+    {
+     "id": "l3-t3",
+     "t": "Título 3: De las sucesiones",
+     "f": 1
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "title": "Libro 4",
+   "units": [
+    {
+     "id": "l4-t1",
+     "t": "Título 1: De las obligaciones",
+     "f": 1
+    },
+    {
+     "id": "l4-t2",
+     "t": "Título 2: De los contratos",
+     "f": 1
+    },
+    {
+     "id": "l4-t3",
+     "t": "Título 3: Del régimen económico matrimonial",
+     "f": 1
+    },
+    {
+     "id": "l4-t4",
+     "t": "Título 4: Del contrato de compra y venta",
+     "f": 1
+    },
+    {
+     "id": "l4-t5",
+     "t": "Título 5: De la permuta",
+     "f": 1
+    },
+    {
+     "id": "l4-t6",
+     "t": "Título 6: Del contrato de arrendamiento",
+     "f": 1
+    },
+    {
+     "id": "l4-t7",
+     "t": "Título 7: De los censos",
+     "f": 1
+    },
+    {
+     "id": "l4-t8",
+     "t": "Título 8: De la sociedad",
+     "f": 1
+    },
+    {
+     "id": "l4-t9",
+     "t": "Título 9: Del mandato",
+     "f": 1
+    },
+    {
+     "id": "l4-t10",
+     "t": "Título 10: Del préstamo",
+     "f": 1
+    },
+    {
+     "id": "l4-t11",
+     "t": "Título 11: Del depósito",
+     "f": 1
+    },
+    {
+     "id": "l4-t12",
+     "t": "Título 12: De los contratos aleatorios o de suerte",
+     "f": 1
+    },
+    {
+     "id": "l4-t13",
+     "t": "Título 13: De las transacciones y compromisos",
+     "f": 1
+    },
+    {
+     "id": "l4-t14",
+     "t": "Título 14: De la fianza",
+     "f": 1
+    },
+    {
+     "id": "l4-t15",
+     "t": "Título 15: De los contratos de prenda, hipoteca y anticresis",
+     "f": 1
+    },
+    {
+     "id": "l4-t16",
+     "t": "Título 16: De las obligaciones que se contraen sin convenio",
+     "f": 1
+    },
+    {
+     "id": "l4-t17",
+     "t": "Título 17: De la concurrencia y prelación de créditos",
+     "f": 1
+    },
+    {
+     "id": "l4-t18",
+     "t": "Título 18: De la prescripción",
+     "f": 1
+    }
+   ]
+  }
+ ]
+}

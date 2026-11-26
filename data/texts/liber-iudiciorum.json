@@ -1,0 +1,15 @@
+{
+ "id": "liber-iudiciorum",
+ "title": "Liber Iudiciorum (Lex Visigothorum)",
+ "date": "654 (revised 681)",
+ "kind": "Placeholder",
+ "status": "placeholder",
+ "lang": "la",
+ "summary": "The territorial code of the Visigothic kingdom, in twelve books. The main text will be the Latin.",
+ "source": {
+  "edition": "Source to be confirmed.",
+  "urls": []
+ },
+ "notes": "Not in version 1. A Latin text from Zeumer’s public-domain 1902 edition (MGH) is the planned source.",
+ "parts": []
+}

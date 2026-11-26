@@ -1,0 +1,15 @@
+{
+ "id": "fuero-real",
+ "title": "Fuero Real",
+ "date": "1255",
+ "kind": "Placeholder",
+ "status": "placeholder",
+ "lang": "es",
+ "summary": "Alfonso X’s code in four books, granted to Castilian towns as a uniform local law.",
+ "source": {
+  "edition": "Source to be confirmed.",
+  "urls": []
+ },
+ "notes": "Not in version 1. The 1836 Real Academia de la Historia text is the planned source.",
+ "parts": []
+}

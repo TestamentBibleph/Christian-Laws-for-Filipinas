@@ -1,0 +1,58 @@
+{
+ "id": "leyes-de-burgos",
+ "title": "Leyes de Burgos (repealed)",
+ "date": "1512; modified 1513",
+ "kind": "Surviving text",
+ "status": "text",
+ "lang": "es",
+ "summary": "Ordinances on the treatment of the Indians of Hispaniola, issued at Burgos in 1512 and modified at Valladolid in 1513. They were later repealed.",
+ "source": {
+  "edition": "Transcription supplied by the site owner (source: Archivo General de Indias, Patronato 174, ramo 1).",
+  "urls": []
+ },
+ "notes": "The section headings were added by whoever prepared this transcription. The spelling is that of the manuscript.",
+ "quality": "transcribed",
+ "parts": [
+  {
+   "id": "t",
+   "title": "Text",
+   "units": [
+    {
+     "id": "t-s2",
+     "t": "Ordenanzas Reales Para El Buen Regimiento Y Tratamiento De Los Indios",
+     "f": 1
+    },
+    {
+     "id": "t-s3",
+     "t": "Preámbulo Real",
+     "f": 1
+    },
+    {
+     "id": "t-s5",
+     "t": "Ordenanzas De 1513, Declarando Y Moderando Las De Burgos De 1512 Preámbulo De Las Modificaciones",
+     "f": 1
+    },
+    {
+     "id": "t-s6",
+     "t": "Mandato Final De Obediencia Y Promulgación",
+     "f": 1
+    },
+    {
+     "id": "t-s7",
+     "t": "Promulgación De Las Modificaciones De 1513 Mandato Final De Las Modificaciones",
+     "f": 1
+    },
+    {
+     "id": "t-s8",
+     "t": "Firmas Y Validación",
+     "f": 1
+    },
+    {
+     "id": "t-s9",
+     "t": "Nota Del Archivo",
+     "f": 1
+    }
+   ]
+  }
+ ]
+}

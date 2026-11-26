@@ -1,0 +1,98 @@
+{
+ "id": "leyes-nuevas",
+ "title": "Leyes Nuevas",
+ "date": "1542–1543",
+ "kind": "Surviving text",
+ "status": "text",
+ "lang": "es",
+ "summary": "The New Laws of 1542, with the additions of 1543. They reorganised the Council of the Indies and the audiencias and restricted the encomienda and Indian slavery.",
+ "source": {
+  "edition": "Transcription supplied by the site owner, published in Mexico on 13 March 1544.",
+  "urls": []
+ },
+ "notes": "The chapter headings were added by whoever prepared this transcription. The spelling has been modernised in part.",
+ "quality": "transcribed",
+ "parts": [
+  {
+   "id": "t",
+   "title": "Text",
+   "units": [
+    {
+     "id": "t-s1",
+     "t": "Materia Preliminar Y Administración Del Consejo De Indias Título Y Lugar De Promulgación En México (1544)",
+     "f": 1
+    },
+    {
+     "id": "t-s2",
+     "t": "Preámbulo Real Y Títulos",
+     "f": 1
+    },
+    {
+     "id": "t-s3",
+     "t": "Fundamento De Las Nuevas Leyes",
+     "f": 1
+    },
+    {
+     "id": "t-s4",
+     "t": "Las Nuevas Audiencias Y Sus Atribuciones Judiciales",
+     "f": 1
+    },
+    {
+     "id": "t-s5",
+     "t": "Las Reformas Fundamentales Sobre El Trato A Los Indígenas",
+     "f": 1
+    },
+    {
+     "id": "t-s6",
+     "t": "Las Reformas Fundamentales Sobre El Trato A Los Indígenas Y La Encomienda",
+     "f": 1
+    },
+    {
+     "id": "t-s7",
+     "t": "Descubrimientos, Tributos Y Disposiciones Adicionales",
+     "f": 1
+    },
+    {
+     "id": "t-s8",
+     "t": "Mandato Final De Obediencia Y Promulgación (De La Provisión De",
+     "f": 1
+    },
+    {
+     "id": "t-s9",
+     "t": "Las Adiciones Y Declaraciones De 1543 (Valladolid) Título Y Preámbulo De Las Adiciones De 1543",
+     "f": 1
+    },
+    {
+     "id": "t-s10",
+     "t": "Mandato Final De Las Adiciones De 1543",
+     "f": 1
+    },
+    {
+     "id": "t-s11",
+     "t": "Conchensis. -El Dotor Bernal. -El Licenciado Gutierre Velázquez. -El",
+     "f": 1
+    },
+    {
+     "id": "t-s13",
+     "t": "Orden De Promulgación En La Nueva España (26 De Junio De 1543)",
+     "f": 1
+    },
+    {
+     "id": "t-s14",
+     "t": "Acta Notarial De Presentación Y Obediencia En México (13 De Marzo De 1544)",
+     "f": 1
+    },
+    {
+     "id": "t-s15",
+     "t": "Acta Notarial Del Pregón Público En La Plaza Mayor De México (24 De Marzo De 1544)",
+     "f": 1
+    },
+    {
+     "id": "t-s16",
+     "t": "Certificación Del Escribano Para Su Envío Al Consejo De Indias (26 De Mayo De 1544)",
+     "f": 1
+    }
+   ]
+  }
+ ]
+}
