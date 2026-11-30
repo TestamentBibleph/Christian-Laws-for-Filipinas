@@ -1,50 +1,47 @@
-# Corpus Iuris Antiquum: Gratian's Decretum and the law of Spain
+# Corpus Iuris Antiquum: Gratian's Decretum and the law of Spain (version 1)
 
-A static website (no server, no build step). Search, a table of contents of every work, full-text search, day/night themes.
+A static legal portal in the style of a government law site: a contents tree on the left, the text in the page, numbered provisions with their own links, and a search engine. No server and no build step.
 
-## Two groups (switch with the tabs)
+## What changed from the earlier layout
+- **No pop-up reader.** Every work, section and provision is an ordinary page address (for example `#/w/siete-partidas/p2-t12/p3`).
+- **One structure for every work:** part (book) → title or section → numbered provision (ley, artículo, canon, capítulo). The tree on the left follows it.
+- **Search:** one box searches all works, or one work. Accents are ignored, u/v and i/j count as the same letter, all words must appear in the same provision, "quotation marks" find a phrase, and `word*` matches any ending. Results open at the provision with the words highlighted. A word index is built in advance (`data/search`), so searching downloads only the pages that match.
+- **Study tools:** save provisions with the star (kept in your browser, see **Saved**), change the text size, show the source page numbers, print any section, day/night theme, and `/` to jump to the search box.
+- **Corrected text:** the scanned works were cleaned automatically (about 4,400 corrections). The list of changes is in `data/corrections.tsv`.
+
+## Contents
 | Group | Works with text now | Language |
 |---|---|---|
-| Canon Law | Decretum Gratiani: Pars I (101 distinctiones), Pars II (36 causae, 163 quaestiones), Pars III (De consecratione) | Latin |
-| Spanish Tradition | Siete Partidas, Ordenamiento de Alcalá, Leyes de Burgos, Nueva Recopilación (with Autos acordados), Leyes Nuevas, Recopilación de Indias, Penal Code 1870, Civil Code (consolidated) | Castilian |
+| Canon Law | Decretum Gratiani (Pars I, II and III) | Latin |
+| Spanish Tradition | Siete Partidas, Leyes de Toro, Ordenamiento de Alcalá, Leyes de Burgos, Nueva Recopilación, Leyes Nuevas, Recopilación de Indias, Penal Code 1870, Civil Code (consolidated) | Castilian |
 
-Two Spanish works are placeholders because no file has been supplied yet: the Novísima Recopilación and the Patronato Real cédulas. The **Pending** tab lists them with other open items. The interface and all introductions are in English.
+Four Spanish works are placeholders in version 1: Liber Iudiciorum (Latin), Fuero Real, Novísima Recopilación and Patronato Real. The **Pending** page lists them with other open items.
 
 ## Start a fresh GitHub site
 1. Create a **new public repository** (e.g. `corpus-iuris`, or `YOUR-USERNAME.github.io`).
-2. Unzip this package. In the repository choose **Add file → Upload files** and drag in everything inside the `corpus-iuris-site` folder (`index.html`, `README.md`, `LICENSES.md` and the `data`, `fonts` and `tools` folders). Commit. The package holds about 65 files; if the browser stops you, upload the `data/texts` folder in a second batch.
+2. Unzip this package. In the repository choose **Add file → Upload files** and drag in everything inside the `corpus-iuris-site` folder (`index.html`, `README.md`, `LICENSES.md` and the `data`, `fonts` and `tools` folders). The package has about 70 files. If the browser stops you, upload `data/texts` and `data/search` in separate batches.
 3. **Settings → Pages → Deploy from a branch → main → / (root) → Save.** After 1-2 minutes the site is at `https://YOUR-USERNAME.github.io/corpus-iuris/`.
 
 Opening `index.html` directly from your computer will not work (browsers block loading the data files). Use GitHub Pages, or run `python3 -m http.server` in this folder and open http://localhost:8000.
 
-## How to use
-- **Library**: the group tabs filter the list. Click a work to see its summary, source, notes and contents.
-- **Contents**: inside a work, click any title to read it, with Previous and Next buttons. Each section has its own link (`#codigo-civil-1889/l1-t2`).
-- **Table of Contents** tab: every work opened into its parts and titles. Typing in the search box filters it.
-- **Search**: the search box matches titles and headings. Under the results, the button **Search the full text of every work** scans all the texts (about 28 MB, so use it on Wi-Fi). Inside a work, **Find in this work** searches only that work and highlights the hits. Search ignores accents and treats u/v and i/j as the same letter, so "ius" finds *ivs*.
-- **Pending**, **Glossary**, and a **Day / Night** button (night is dark red; the choice is remembered).
-- Badges show each work's state: text entered or placeholder, and whether the text is uncorrected OCR, a clean transcription or a supplied transcription.
-
 ## Known limits (please read)
-- **Most Spanish texts are uncorrected OCR** (Partidas, Fuero Real, Liber Iudiciorum, Alcalá, Nueva Recopilación, Indias, Penal Code). They contain recognition errors, and the notes printed at the foot of the original pages are mixed into the text. Page markers show the position in the source PDF. Check any passage against the scan before quoting it.
-- **Some titles are merged.** Titles are found from the running heads of the pages. Where a head was not recognised, its pages sit under the previous title, and the label shows a range such as "Títulos 3–5". Nothing is dropped, but the title list is not complete.
-- **Left out:** the BOE/RAH modern studies and front matter (including Pérez Martín's study of the Fuero Real), the 1807 editor's prologue, and the general index in the Indias volume III. The Alcalá text is cut into six-page blocks because its headings are too damaged to read.
-- **Liber Iudiciorum:** this is Zeumer's critical edition (MGH, 1902). Most of the variant-reading apparatus is removed, but some remains in the text, and the Latin has OCR errors. Titles are found from the printed law numbers, so some are merged and shown as ranges ("Tituli 3–4"). The Euric fragments and later laws in the same volume are not included.
-- **Leyes de Toro:** the text is a transcription in modernised spelling supplied by the site owner. Confirm who prepared it and under what terms.
-- **Penal Code 1870:** the article numbers printed in the OCR are often wrong, so titles are located by their headings instead.
+- **The scanned works are machine-corrected, not proofread.** They are the Partidas, Alcalá, Nueva Recopilación, Indias and the Penal Code. The program fixes spacing, joins split words and corrects clear single-letter errors, but it misses errors and can introduce a few. Notes printed at the foot of the original pages may still be mixed into the text. Check any passage against the scan before quoting it.
+- **Provision numbers in the scanned works are rebuilt from the printed headings.** Where a heading was damaged, the number is inferred from the order, so a few provisions may be misnumbered or missing (for example, about 5,400 of the 6,377 laws of the Indias were found). Some titles are merged and shown as a range, such as "Títulos 3–5". The Penal Code article numbers are the least reliable.
+- **Left out:** the BOE/RAH modern studies and front matter, the editors' prologues, and the general index of the Indias volume III.
 - **Civil Code:** this is the current consolidated text with amendments, not the original 1889 wording.
-- **Decretum:** the Latin is a clean transcription, but palea and canon markers are not yet separated. The transcription's own terms (www.internetsv.info) must be confirmed.
-- **Rights:** see `LICENSES.md`. Three works come from BOE reprints under a CC BY-NC-ND notice; the site uses only the historical text, but you should confirm that this fits the licence.
+- **Decretum:** a clean Latin transcription; palea markers are not separated yet. Confirm the transcription site's terms (www.internetsv.info).
+- **Leyes de Toro:** the owner says it transcribes the 1544 Salamanca edition (Juan de Junta) digitised by the Robbins Collection, but the file uses modernised spelling and its headings were added by its preparer.
+- **Rights:** see `LICENSES.md`, especially the note on the BOE reprints.
 
 ## Data format
-- `data/site.json`: the groups (order of works) and the glossary.
-- `data/texts/<id>.json`: one metadata file per work (title, date, kind, status, lang, summary, notes, source, and the list of parts and sections).
-- `data/texts/<id>.c1.json`, `.c2.json` ...: the text itself, in files of about 1.5 MB. Each section is a list of blocks `["p", "text"]`. Block kinds: `p` paragraph, `h` heading, `d` dictum, `k` canon heading, `a` article (`["a","text","Artículo 5"]`), `pg` page marker.
-- `data/placeholders.json`: the Pending list.
-- `data/index.json`: the search index and contents, **generated** from the files above.
+- `data/site.json`: the groups (order of works) and the glossary. `data/placeholders.json`: the Pending list.
+- `data/texts/<id>.json`: one metadata file per work (title, date, kind, status, lang, summary, notes, source, and the parts and sections with their file numbers).
+- `data/texts/<id>.c1.json`, `.c2.json` ...: the text, in files of about 1.3 MB. Each section is a list of provisions `{"n":"Ley 3","b":[blocks]}`. Block kinds: `p` paragraph, `r` rubric, `h` heading, `d` dictum, `k` canon heading, `pg` source page marker.
+- `data/index.json` and `data/search/<id>.json`: **generated** by `node tools/build-index.mjs` (Node 18 or newer). Rebuild them after any change to the texts and upload them too.
+- `data/corrections.tsv`: every automatic correction (before, after, count).
 
 ## Adding or changing texts
-Easiest: give Claude the zip and the new file, and upload the new zip it returns. By hand: add the files, list the id in `data/site.json`, then run `node tools/build-index.mjs` (Node 18 or newer) and upload the changed files including `data/index.json`. Without Node, an out-of-date `index.json` is the only thing that can go wrong.
+Easiest: give Claude the zip and the new file, and upload the new zip it returns. By hand: add the files, list the id in `data/site.json`, run `node tools/build-index.mjs`, and upload the changed files.
 
 ## Copyright rule
-Only public-domain editions and official legislation. No modern critical editions, modern translations or editorial apparatus. When a source is not free, add a placeholder to `data/placeholders.json` and fill it in later.
+Only public-domain editions and official legislation. When a source is not free, add a placeholder to `data/placeholders.json`.

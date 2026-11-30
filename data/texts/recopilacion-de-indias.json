@@ -10,7 +10,7 @@
   "edition": "Facsimile of a later printing of the Recopilación de leyes de los reynos de las Indias, 3 vols.",
   "urls": []
  },
- "notes": "Facsimile edition published by the CEPC and the BOE under a CC BY-NC-ND notice. Only the historical text is used. Confirm that this use fits the licence. The text is uncorrected OCR from the scanned edition, so it contains recognition errors, and the notes printed at the foot of the original pages are mixed into it. Check any passage against the scan before quoting it. Page markers show the position in the source PDF. Libro and title numbers are read from the running heads, so some titles are merged. The general index in volume III is left out.",
+ "notes": "Facsimile edition published by the CEPC and the BOE under a CC BY-NC-ND notice. Only the historical text is used. Confirm that this use fits the licence. The text is uncorrected OCR from the scanned edition, so it contains recognition errors, and the notes printed at the foot of the original pages are mixed into it. Check any passage against the scan before quoting it. Page markers show the position in the source PDF. Libro and title numbers are read from the running heads, so some titles are merged. The general index in volume III is left out. Automatic correction was applied (see About): spacing, split words and clear single-letter errors. Check any passage against the scan before quoting it.",
  "quality": "ocr",
  "parts": [
   {
@@ -20,112 +20,134 @@
     {
      "id": "l1-t1",
      "t": "Título 1. De la Santa Fe Cat61ica",
-     "f": 1
+     "f": 1,
+     "n": 23
     },
     {
      "id": "l1-t2",
      "t": "Título 2. De las Iglesias Catedrales: y Parroquiales",
-     "f": 1
+     "f": 1,
+     "n": 19
     },
     {
      "id": "l1-t3",
      "t": "Título 3. De los Monasterios",
-     "f": 1
+     "f": 1,
+     "n": 20
     },
     {
      "id": "l1-t4",
      "t": "Títulos 4–5. De los Hospitales y Cofradías",
-     "f": 1
+     "f": 1,
+     "n": 19
     },
     {
      "id": "l1-t6",
      "t": "Título 6. Del Patronazgo Real",
-     "f": 1
+     "f": 1,
+     "n": 45
     },
     {
      "id": "l1-t7",
      "t": "Título 7. De los Arzobispos y Obispos",
-     "f": 1
+     "f": 1,
+     "n": 53
     },
     {
      "id": "l1-t8",
      "t": "Título 8. De Ios Concilios Provinciales",
-     "f": 1
+     "f": 1,
+     "n": 9
     },
     {
      "id": "l1-t9",
      "t": "Título 9. De los Jueces Eclesi~sticos y Conservadores",
-     "f": 1
+     "f": 1,
+     "n": 5
     },
     {
      "id": "l1-t10",
      "t": "Título 10. De los Jueces Eclesiásticos y Conservadores",
-     "f": 1
+     "f": 1,
+     "n": 14
     },
     {
      "id": "l1-t11",
      "t": "Título 11. De los Dignidades y Prebendados",
-     "f": 1
+     "f": 1,
+     "n": 16
     },
     {
      "id": "l1-t12",
      "t": "Título 12. De los Clérigos",
-     "f": 1
+     "f": 1,
+     "n": 15
     },
     {
      "id": "l1-t13",
      "t": "Título 13. De los Curas y Doctrineros",
-     "f": 1
+     "f": 1,
+     "n": 22
     },
     {
      "id": "l1-t14",
      "t": "Título 14. De los Religiosos",
-     "f": 1
+     "f": 1,
+     "n": 78
     },
     {
      "id": "l1-t15",
      "t": "Título 15. De los Religiosos Doctrineros",
-     "f": 1
+     "f": 1,
+     "n": 31
     },
     {
      "id": "l1-t16",
      "t": "Título 16. De los Diezmos",
-     "f": 1
+     "f": 1,
+     "n": 27
     },
     {
      "id": "l1-t17",
      "t": "Títulos 17–18. De la Mesada Eclesiástica",
-     "f": 1
+     "f": 1,
+     "n": 12
     },
     {
      "id": "l1-t19",
      "t": "Título 19. De los Tribunales del Santo Oficio",
-     "f": 1
+     "f": 1,
+     "n": 28
     },
     {
      "id": "l1-t20",
      "t": "Título 20. De la Santa Cruzada",
-     "f": 1
+     "f": 1,
+     "n": 27
     },
     {
      "id": "l1-t21",
      "t": "Título 21. De los Questores y limosnas",
-     "f": 1
+     "f": 1,
+     "n": 10
     },
     {
      "id": "l1-t22",
      "t": "Título 22. De las Universidades",
-     "f": 1
+     "f": 1,
+     "n": 51
     },
     {
      "id": "l1-t23",
      "t": "Título 23. De los Colegios y Seminarios",
-     "f": 1
+     "f": 1,
+     "n": 20
     },
     {
      "id": "l1-t24",
      "t": "Título 24. De los Libros que se imprimen",
-     "f": 1
+     "f": 1,
+     "n": 12
     }
    ]
   },
@@ -136,132 +158,158 @@
     {
      "id": "l2-t1",
      "t": "Título 1. De las Leyes , Provisiones y Cédubs",
-     "f": 1
+     "f": 1,
+     "n": 30
     },
     {
      "id": "l2-t2",
      "t": "Título 2. Del Consejo y Junta de Guerra",
-     "f": 1
+     "f": 1,
+     "n": 72
     },
     {
      "id": "l2-t3",
      "t": "Títulos 3–4. Del Presidente y los del Consejo",
-     "f": 1
+     "f": 1,
+     "n": 22
     },
     {
      "id": "l2-t5",
      "t": "Título 5. De los Secretarios del Consejo",
-     "f": 1
+     "f": 1,
+     "n": 21
     },
     {
      "id": "l2-t6",
      "t": "Título 6. De los Secretarios del Consejo",
-     "f": 1
+     "f": 1,
+     "n": 37
     },
     {
      "id": "l2-t7",
      "t": "Títulos 7–8. Del Tesorero General",
-     "f": 1
+     "f": 1,
+     "n": 20
     },
     {
      "id": "l2-t9",
      "t": "Título 9. De los Relatores del Consejo",
-     "f": 1
+     "f": 1,
+     "n": 7
     },
     {
      "id": "l2-t10",
      "t": "Título 10. Del Escribano de Cámara",
-     "f": 1
+     "f": 1,
+     "n": 19
     },
     {
      "id": "l2-t11",
      "t": "Título 11. De los Contadores del Consejo",
-     "f": 1
+     "f": 1,
+     "n": 24
     },
     {
      "id": "l2-t12",
      "t": "Títulos 12–14. Del Cosm6grafo del Consejo",
-     "f": 1
+     "f": 1,
+     "n": 12
     },
     {
      "id": "l2-t15",
      "t": "Título 15. De las Audiencias y Chancillerías Reales",
-     "f": 1
+     "f": 1,
+     "n": 163
     },
     {
      "id": "l2-t16",
      "t": "Título 16. De los Presidentes y Oidores",
-     "f": 1
+     "f": 2,
+     "n": 91
     },
     {
      "id": "l2-t17",
      "t": "Título 17. De los Alcaldes del Crímen",
-     "f": 2
+     "f": 2,
+     "n": 39
     },
     {
      "id": "l2-t18",
      "t": "Títulos 18–19. De los Fiscales de las Audiencias",
-     "f": 2
+     "f": 2,
+     "n": 37
     },
     {
      "id": "l2-t20",
      "t": "Título 20. De los Alguaciles mayores",
-     "f": 2
+     "f": 2,
+     "n": 30
     },
     {
      "id": "l2-t21",
      "t": "Título 21. De los Relatotes de las Audiencias",
-     "f": 2
+     "f": 2,
+     "n": 4
     },
     {
      "id": "l2-t22",
      "t": "Título 22. De los Relatores de las Audiencias",
-     "f": 2
+     "f": 2,
+     "n": 30
     },
     {
      "id": "l2-t23",
      "t": "Título 23. De los Escribanos de Cán1ara",
-     "f": 2
+     "f": 2,
+     "n": 62
     },
     {
      "id": "l2-t24",
      "t": "Título 24. De los Abogados",
-     "f": 2
+     "f": 2,
+     "n": 20
     },
     {
      "id": "l2-t25",
      "t": "Títulos 25–26. De los Receptores y penas de Cán1ara",
-     "f": 2
+     "f": 2,
+     "n": 45
     },
     {
      "id": "l2-t27",
      "t": "Títulos 27–28. De los Receptores ordinarios",
-     "f": 2
+     "f": 2,
+     "n": 49
     },
     {
      "id": "l2-t29",
      "t": "Títulos 29–30. De los Oidores y Visitadores",
-     "f": 2
+     "f": 2,
+     "n": 30
     },
     {
      "id": "l2-t31",
      "t": "Título 31. De los Oidores y Visitadores",
-     "f": 2
+     "f": 2,
+     "n": 13
     },
     {
      "id": "l2-t32",
      "t": "Título 32. Del Juzgado de bienes de difuntos",
-     "f": 2
+     "f": 2,
+     "n": 62
     },
     {
      "id": "l2-t33",
      "t": "Título 33. De las informadoRes y pareceres",
-     "f": 2
+     "f": 2,
+     "n": 20
     },
     {
      "id": "l2-t34",
      "t": "Título 34. De los Visitadores generales",
-     "f": 2
+     "f": 2,
+     "n": 30
     }
    ]
   },
@@ -272,77 +320,92 @@
     {
      "id": "l3-t1",
      "t": "Título 1. De la provision de oficios",
-     "f": 2
+     "f": 2,
+     "n": 4
     },
     {
      "id": "l3-t2",
      "t": "Título 2. De la provision de oficios",
-     "f": 2
+     "f": 2,
+     "n": 59
     },
     {
      "id": "l3-t3",
      "t": "Título 3. De los Vireyes y Presidentes",
-     "f": 2
+     "f": 2,
+     "n": 62
     },
     {
      "id": "l3-t4",
      "t": "Título 4. De la Guerra",
-     "f": 2
+     "f": 2,
+     "n": 22
     },
     {
      "id": "l3-t5",
      "t": "Títulos 5–6. De las Armas , P6Ivora y Munic;ones",
-     "f": 2
+     "f": 2,
+     "n": 19
     },
     {
      "id": "l3-t7",
      "t": "Título 7. De los Castillos y Forcale2.as",
-     "f": 2
+     "f": 2,
+     "n": 10
     },
     {
      "id": "l3-t8",
      "t": "Título 8. De los Castellanos y Akaydcs",
-     "f": 2
+     "f": 2,
+     "n": 29
     },
     {
      "id": "l3-t9",
      "t": "Título 9. De dotacion y situacion· de los Presidios",
-     "f": 2
+     "f": 2,
+     "n": 17
     },
     {
      "id": "l3-t10",
      "t": "Título 10. De los Capitanes , Soldados y Artilleros",
-     "f": 2
+     "f": 2,
+     "n": 25
     },
     {
      "id": "l3-t11",
      "t": "Título 11. De las causas de Soldados",
-     "f": 2
+     "f": 2,
+     "n": 18
     },
     {
      "id": "l3-t12",
      "t": "Título 12. De los Pagamentos, sueldos y ventajas",
-     "f": 2
+     "f": 2,
+     "n": 14
     },
     {
      "id": "l3-t13",
      "t": "Título 13. De los Informes y Relaciones de servicios",
-     "f": 2
+     "f": 2,
+     "n": 18
     },
     {
      "id": "l3-t14",
      "t": "Título 14. De los Informes y Relaciones de servicios",
-     "f": 2
+     "f": 2,
+     "n": 21
     },
     {
      "id": "l3-t15",
      "t": "Título 15. De las precedencias y ceremonias",
-     "f": 2
+     "f": 2,
+     "n": 78
     },
     {
      "id": "l3-t16",
      "t": "Título 16. De las Cartas, y Correos",
-     "f": 2
+     "f": 2,
+     "n": 14
     }
    ]
   },
@@ -353,102 +416,122 @@
     {
      "id": "l4-t1",
      "t": "Título 1. De los Descubrin1ie11tos",
-     "f": 2
+     "f": 2,
+     "n": 13
     },
     {
      "id": "l4-t2",
      "t": "Título 2. De los Descubri1nientos",
-     "f": 2
+     "f": 2,
+     "n": 7
     },
     {
      "id": "l4-t3",
      "t": "Título 3. De los descubrimientos por Tien a",
-     "f": 2
+     "f": 2,
+     "n": 26
     },
     {
      "id": "l4-t4",
      "t": "Título 4. De las poblaciones",
-     "f": 2
+     "f": 2,
+     "n": 5
     },
     {
      "id": "l4-t5",
      "t": "Títulos 5–6. De las poblaciones",
-     "f": 2
+     "f": 2,
+     "n": 11
     },
     {
      "id": "l4-t7",
      "t": "Título 7. De la poblacion de Ciudades, y Villas",
-     "f": 2
+     "f": 2,
+     "n": 21
     },
     {
      "id": "l4-t8",
      "t": "Títulos 8–9. De los Cabildos y Concejos",
-     "f": 2
+     "f": 2,
+     "n": 30
     },
     {
      "id": "l4-t10",
      "t": "Títulos 10–11. De los Oficios Concejiles",
-     "f": 2
+     "f": 2,
+     "n": 19
     },
     {
      "id": "l4-t12",
      "t": "Título 12. De la venta , y composicion de tierras",
-     "f": 2
+     "f": 2,
+     "n": 16
     },
     {
      "id": "l4-t13",
      "t": "Título 13. De los Propios , y P6sicos",
-     "f": 2
+     "f": 2,
+     "n": 15
     },
     {
      "id": "l4-t14",
      "t": "Título 14. De las Alh6ndigas",
-     "f": 2
+     "f": 2,
+     "n": 9
     },
     {
      "id": "l4-t15",
      "t": "Título 15. De las sisas,. derramas ., y contribu.ciones",
-     "f": 2
+     "f": 2,
+     "n": 8
     },
     {
      "id": "l4-t16",
      "t": "Título 16",
-     "f": 2
+     "f": 2,
+     "n": 7
     },
     {
      "id": "l4-t17",
      "t": "Título 17. De los caminos públicos",
-     "f": 2
+     "f": 2,
+     "n": 9
     },
     {
      "id": "l4-t18",
      "t": "Título 18. Del comercio, mantenim ientos, &c",
-     "f": 2
+     "f": 2,
+     "n": 22
     },
     {
      "id": "l4-t19",
      "t": "Títulos 19–20",
-     "f": 2
+     "f": 2,
+     "n": 15
     },
     {
      "id": "l4-t21",
      "t": "Título 21. Del ensaye , y fundicion del oro , y plata",
-     "f": 2
+     "f": 2,
+     "n": 3
     },
     {
      "id": "l4-t22",
      "t": "Título 22. De los Alcaldes mayores de minas",
-     "f": 2
+     "f": 2,
+     "n": 20
     },
     {
      "id": "l4-t23",
      "t": "Títulos 23–24. De fas Casas de ·morieda , y sus Oficiáles",
-     "f": 2
+     "f": 3,
+     "n": 25
     },
     {
      "id": "l4-t25",
      "t": "Título 25. De la . pesquería , y avío de perbs",
-     "f": 2
+     "f": 3,
+     "n": 46
     }
    ]
   },
@@ -459,57 +542,68 @@
     {
      "id": "l5-t2",
      "t": "Título 2. De los Gobernadores , y Corregidores",
-     "f": 2
+     "f": 3,
+     "n": 49
     },
     {
      "id": "l5-t3",
      "t": "Título 3. De los Alcaldes ordinarios",
-     "f": 2
+     "f": 3,
+     "n": 13
     },
     {
      "id": "l5-t4",
      "t": "Títulos 4–5. De los Alcaldes , y Hermanos de. la Mesta",
-     "f": 2
+     "f": 3,
+     "n": 22
     },
     {
      "id": "l5-t6",
      "t": "Título 6. De los Protomédicos",
-     "f": 2
+     "f": 3,
+     "n": 7
     },
     {
      "id": "l5-t7",
      "t": "Título 7. De los Escribanos de Gobernacion",
-     "f": 2
+     "f": 3,
+     "n": 13
     },
     {
      "id": "l5-t8",
      "t": "Títulos 8–9. De los Escribanos de Gobernacion",
-     "f": 3
+     "f": 3,
+     "n": 48
     },
     {
      "id": "l5-t10",
      "t": "Títulos 10–11. De los·pleytos , y ·sentencias",
-     "f": 3
+     "f": 3,
+     "n": 14
     },
     {
      "id": "l5-t12",
      "t": "Título 12. De las. apelaciones , y suplicaciones",
-     "f": 3
+     "f": 3,
+     "n": 29
     },
     {
      "id": "l5-t13",
      "t": "Título 13. De 1as entregas , y execuciones",
-     "f": 3
+     "f": 3,
+     "n": 15
     },
     {
      "id": "l5-t14",
      "t": "Título 14. De las residencias",
-     "f": 3
+     "f": 3,
+     "n": 5
     },
     {
      "id": "l5-t15",
      "t": "Título 15. De las residencias",
-     "f": 3
+     "f": 3,
+     "n": 55
     }
    ]
   },
@@ -520,72 +614,86 @@
     {
      "id": "l6-t1",
      "t": "Título 1. De los Indios",
-     "f": 3
+     "f": 3,
+     "n": 32
     },
     {
      "id": "l6-t2",
      "t": "Título 2. De la libertad de los Indios",
-     "f": 3
+     "f": 3,
+     "n": 33
     },
     {
      "id": "l6-t3",
      "t": "Título 3. De las Caxas de censos",
-     "f": 3
+     "f": 3,
+     "n": 6
     },
     {
      "id": "l6-t4",
      "t": "Título 4. De las Caxas de censos",
-     "f": 3
+     "f": 3,
+     "n": 42
     },
     {
      "id": "l6-t5",
      "t": "Títulos 5–7. De los tributos , y tasas",
-     "f": 3
+     "f": 3,
+     "n": 68
     },
     {
      "id": "l6-t8",
      "t": "Títulos 8–9. De los Repartimientos , y Encomiendas",
-     "f": 3
+     "f": 3,
+     "n": 80
     },
     {
      "id": "l6-t10",
      "t": "Títulos 10–11. Del buen tratamiento de los Indios",
-     "f": 3
+     "f": 3,
+     "n": 35
     },
     {
      "id": "l6-t12",
      "t": "Títulos 12–13. Del servicio personal",
-     "f": 3
+     "f": 3,
+     "n": 46
     },
     {
      "id": "l6-t14",
      "t": "Título 14. Del servicio en minas",
-     "f": 3
+     "f": 3,
+     "n": 5
     },
     {
      "id": "l6-t15",
      "t": "Título 15. Del servicio en minas",
-     "f": 3
+     "f": 3,
+     "n": 37
     },
     {
      "id": "l6-t16",
      "t": "Título 16. De los Indios de Chile",
-     "f": 3
+     "f": 3,
+     "n": 36
     },
     {
      "id": "l6-t17",
      "t": "Título 17. De los Indios de Tucuman",
-     "f": 3
+     "f": 3,
+     "n": 15
     },
     {
      "id": "l6-t18",
      "t": "Título 18. De los Sangleyes",
-     "f": 3
+     "f": 3,
+     "n": 6
     },
     {
      "id": "l6-t19",
      "t": "Título 19. De las Confirmaciones",
-     "f": 3
+     "f": 3,
+     "n": 4
     }
    ]
   },
@@ -596,22 +704,26 @@
     {
      "id": "l7-t1",
      "t": "Títulos 1–2. De los Pesquisidores , y Jueccs. ·",
-     "f": 3
+     "f": 3,
+     "n": 34
     },
     {
      "id": "l7-t3",
      "t": "Títulos 3–4. De los Vagabundos , y Gitano.s",
-     "f": 3
+     "f": 3,
+     "n": 22
     },
     {
      "id": "l7-t5",
      "t": "Títulos 5–6. De las Cárceles, y Carceleros",
-     "f": 3
+     "f": 3,
+     "n": 40
     },
     {
      "id": "l7-t7",
      "t": "Título 7. De los delitos , y penas",
-     "f": 3
+     "f": 3,
+     "n": 28
     }
    ]
   },
@@ -622,52 +734,62 @@
     {
      "id": "l8-t1",
      "t": "Título 1. De las Contadurías de Cuentas",
-     "f": 3
+     "f": 3,
+     "n": 106
     },
     {
      "id": "l8-t2",
      "t": "Título 2. De los Tribunales de hacienda Real.·",
-     "f": 3
+     "f": 3,
+     "n": 4
     },
     {
      "id": "l8-t3",
      "t": "Título 3. De los Tribunales de hacienda Real",
-     "f": 3
+     "f": 3,
+     "n": 19
     },
     {
      "id": "l8-t4",
      "t": "Títulos 4–5. De los Oficiales Reales",
-     "f": 3
+     "f": 3,
+     "n": 63
     },
     {
      "id": "l8-t6",
      "t": "Título 6. De las ·caxas Reales",
-     "f": 3
+     "f": 3,
+     "n": 27
     },
     {
      "id": "l8-t7",
      "t": "Título 7. De los Libros Reales",
-     "f": 3
+     "f": 3,
+     "n": 28
     },
     {
      "id": "l8-t8",
      "t": "Título 8. De la adminiscracion de la hacienda ReaJ.'",
-     "f": 3
+     "f": 4,
+     "n": 31
     },
     {
      "id": "l8-t9",
      "t": "Título 9. De los tributos Reales de· Indios",
-     "f": 3
+     "f": 4,
+     "n": 28
     },
     {
      "id": "l8-t10",
      "t": "Título 10. De los quintos Reales",
-     "f": 3
+     "f": 4,
+     "n": 35
     },
     {
      "id": "l8-t11",
      "t": "Título 11. De la venta de oficios",
-     "f": 4
+     "f": 4,
+     "n": 327
     }
    ]
   },
@@ -678,217 +800,260 @@
     {
      "id": "l9-t1",
      "t": "Título 1. De la Real Audiencia, y Casa de Concratacion",
-     "f": 4
+     "f": 4,
+     "n": 90
     },
     {
      "id": "l9-t2",
      "t": "Título 2. Del Presidente, y Jueces de la Casa",
-     "f": 4
+     "f": 4,
+     "n": 44
     },
     {
      "id": "l9-t3",
      "t": "Título 3. De los Jueces Letrados de la Casa",
-     "f": 4
+     "f": 4,
+     "n": 21
     },
     {
      "id": "l9-t4",
      "t": "Título 4. Del Juez Oficial , que reside en Cádiz",
-     "f": 4
+     "f": 4,
+     "n": 27
     },
     {
      "id": "l9-t5",
      "t": "Título 5. Del Juez 06cial , y C6nsu1",
-     "f": 4
+     "f": 4,
+     "n": 12
     },
     {
      "id": "l9-t6",
      "t": "Título 6. Del Prior , y C6nsules",
-     "f": 4
+     "f": 4,
+     "n": 58
     },
     {
      "id": "l9-t7",
      "t": "Título 7. Del Correo mayo r de la Casa",
-     "f": 4
+     "f": 4,
+     "n": 22
     },
     {
      "id": "l9-t8",
      "t": "Título 8. De la Contaduría de Averías",
-     "f": 4
+     "f": 4,
+     "n": 59
     },
     {
      "id": "l9-t9",
      "t": "Título 9. De la Contribucion de Averías",
-     "f": 4
+     "f": 4,
+     "n": 48
     },
     {
      "id": "l9-t10",
      "t": "Títulos 10–12. De los Escribanos de Cámara",
-     "f": 4
+     "f": 4,
+     "n": 13
     },
     {
      "id": "l9-t13",
      "t": "Título 13. De los Compradores de Plata",
-     "f": 4
+     "f": 4,
+     "n": 7
     },
     {
      "id": "l9-t14",
      "t": "Título 14. De los bienes de difuntos",
-     "f": 4
+     "f": 4,
+     "n": 31
     },
     {
      "id": "l9-t15",
      "t": "Título 15. De los Generales, y Almirantes",
-     "f": 4
+     "f": 4,
+     "n": 102
     },
     {
      "id": "l9-t16",
      "t": "Título 16. Del Veedor, y Contador",
-     "f": 4
+     "f": 4,
+     "n": 58
     },
     {
      "id": "l9-t17",
      "t": "Títulos 17–18. Del Proveedor , y Provisión",
-     "f": 4
+     "f": 4,
+     "n": 47
     },
     {
      "id": "l9-t19",
      "t": "Título 19. Del Tenedor de Bastimentos",
-     "f": 4
+     "f": 4,
+     "n": 14
     },
     {
      "id": "l9-t20",
      "t": "Título 20. Del Escribano mayor de Armadas",
-     "f": 4
+     "f": 5,
+     "n": 14
     },
     {
      "id": "l9-t21",
      "t": "Título 21. De los Capitanes, y Alféreces",
-     "f": 4
+     "f": 5,
+     "n": 51
     },
     {
      "id": "l9-t22",
      "t": "Título 22. Del Piloto mayor , y Cosm6grafos",
-     "f": 4
+     "f": 5,
+     "n": 54
     },
     {
      "id": "l9-t23",
      "t": "Título 23. Del Piloto mayor , y Cosm6grafos",
-     "f": 4
+     "f": 5,
+     "n": 23
     },
     {
      "id": "l9-t24",
      "t": "Título 24. De los Maestres de Plata",
-     "f": 5
+     "f": 5,
+     "n": 53
     },
     {
      "id": "l9-t25",
      "t": "Título 25. De los Pasageros",
-     "f": 5
+     "f": 5,
+     "n": 23
     },
     {
      "id": "l9-t26",
      "t": "Título 26. De los Pasageros",
-     "f": 5
+     "f": 5,
+     "n": 56
     },
     {
      "id": "l9-t27",
      "t": "Título 27. De los Extrangeros",
-     "f": 5
+     "f": 5,
+     "n": 28
     },
     {
      "id": "l9-t28",
      "t": "Título 28. De los Fabricadores , y Calafates",
-     "f": 5
+     "f": 5,
+     "n": 31
     },
     {
      "id": "l9-t29",
      "t": "Título 29. De las Armadas , y Flotas",
-     "f": 5
+     "f": 5,
+     "n": 7
     },
     {
      "id": "l9-t30",
      "t": "Título 30. De las Armadas , y Flotas",
-     "f": 5
+     "f": 5,
+     "n": 46
     },
     {
      "id": "l9-t31",
      "t": "Título 31. Del Aforamiento , y Fletes",
-     "f": 5
+     "f": 5,
+     "n": 5
     },
     {
      "id": "l9-t32",
      "t": "Título 32. Del apresto de las Armadas, y Flotas",
-     "f": 5
+     "f": 5,
+     "n": 7
     },
     {
      "id": "l9-t33",
      "t": "Título 33. De los Registros",
-     "f": 5
+     "f": 5,
+     "n": 64
     },
     {
      "id": "l9-t34",
      "t": "Título 34. De la Carg a, y Descarga",
-     "f": 5
+     "f": 5,
+     "n": 32
     },
     {
      "id": "l9-t35",
      "t": "Título 35. De las v1s1tas de Navíos",
-     "f": 5
+     "f": 5,
+     "n": 62
     },
     {
      "id": "l9-t36",
      "t": "Título 36. De la navegacion , y viage",
-     "f": 5
+     "f": 5,
+     "n": 71
     },
     {
      "id": "l9-t37",
      "t": "Título 37. De los Navíos arribados",
-     "f": 5
+     "f": 5,
+     "n": 4
     },
     {
      "id": "l9-t38",
      "t": "Título 38. De los Navíos arribados",
-     "f": 5
+     "f": 5,
+     "n": 26
     },
     {
      "id": "l9-t39",
      "t": "Título 39. De los Aseguradores",
-     "f": 5
+     "f": 5,
+     "n": 47
     },
     {
      "id": "l9-t40",
      "t": "Título 40. De los Jueces de Registros",
-     "f": 5
+     "f": 5,
+     "n": 24
     },
     {
      "id": "l9-t41",
      "t": "Título 41. Del comercio, y navegacion",
-     "f": 5
+     "f": 5,
+     "n": 43
     },
     {
      "id": "l9-t42",
      "t": "Título 42. De la navegacion , y comercio",
-     "f": 5
+     "f": 5,
+     "n": 26
     },
     {
      "id": "l9-t43",
      "t": "Título 43. De los Puercos",
-     "f": 5
+     "f": 5,
+     "n": 15
     },
     {
      "id": "l9-t44",
      "t": "Título 44. De las Armadas del Mar del Sur",
-     "f": 5
+     "f": 5,
+     "n": 17
     },
     {
      "id": "l9-t45",
      "t": "Título 45. De la navegacion, y comercio de Filipinas",
-     "f": 5
+     "f": 5,
+     "n": 73
     },
     {
      "id": "l9-t46",
      "t": "Título 46. De los Consulados de Lima, y México",
-     "f": 5
+     "f": 5,
+     "n": 67
     }
    ]
   }

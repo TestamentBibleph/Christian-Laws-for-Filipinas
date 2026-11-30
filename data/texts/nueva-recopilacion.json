@@ -10,7 +10,7 @@
   "edition": "Nueva Recopilación (reprint of 1775), 3 vols.",
   "urls": []
  },
- "notes": "Reprint published by the BOE and the Real Academia de la Historia under a CC BY-NC-ND 4.0 notice. Only the historical text is used; the modern studies are left out. Confirm that this use fits the licence. The text is uncorrected OCR from the scanned edition, so it contains recognition errors, and the notes printed at the foot of the original pages are mixed into it. Check any passage against the scan before quoting it. Page markers show the position in the source PDF. Libro and title numbers are read from the running heads, so some titles are merged and shown as ranges. The 1567 original print is not yet available.",
+ "notes": "Reprint published by the BOE and the Real Academia de la Historia under a CC BY-NC-ND 4.0 notice. Only the historical text is used; the modern studies are left out. Confirm that this use fits the licence. The text is uncorrected OCR from the scanned edition, so it contains recognition errors, and the notes printed at the foot of the original pages are mixed into it. Check any passage against the scan before quoting it. Page markers show the position in the source PDF. Libro and title numbers are read from the running heads, so some titles are merged and shown as ranges. The 1567 original print is not yet available. Automatic correction was applied (see About): spacing, split words and clear single-letter errors. Check any passage against the scan before quoting it.",
  "quality": "ocr",
  "parts": [
   {
@@ -20,52 +20,62 @@
     {
      "id": "l1-t1",
      "t": "Título 1. De la santa Fe Catholica",
-     "f": 1
+     "f": 1,
+     "n": 12
     },
     {
      "id": "l1-t2",
      "t": "Título 2. De la libertad, y exempcion de las Iglesias",
-     "f": 1
+     "f": 1,
+     "n": 17
     },
     {
      "id": "l1-t3",
      "t": "Título 3. De los Perlados, i Clerigos",
-     "f": 1
+     "f": 1,
+     "n": 32
     },
     {
      "id": "l1-t4",
      "t": "Título 4. De los Clerigos de Corona",
-     "f": 1
+     "f": 1,
+     "n": 12
     },
     {
      "id": "l1-t5",
      "t": "Título 5",
-     "f": 1
+     "f": 1,
+     "n": 3
     },
     {
      "id": "l1-t6",
      "t": "Título 6. Del Patronazgo Real, i de los otros Patrones",
-     "f": 1
+     "f": 1,
+     "n": 15
     },
     {
      "id": "l1-t7",
      "t": "Títulos 7–8. De los Estudios generales",
-     "f": 1
+     "f": 1,
+     "n": 38
     },
     {
      "id": "l1-t9",
      "t": "Título 9. De las Bulas, i Subsidios",
-     "f": 1
+     "f": 1,
+     "n": 3
     },
     {
      "id": "l1-t10",
      "t": "Títulos 10–11. De las Bulas, i Subsidios",
-     "f": 1
+     "f": 1,
+     "n": 19
     },
     {
      "id": "l1-t12",
      "t": "Título 12. De los Romeros, Peregrinos, i Pobres",
-     "f": 1
+     "f": 1,
+     "n": 20
     }
    ]
   },
@@ -76,102 +86,122 @@
     {
      "id": "l2-t1",
      "t": "Títulos 1–2. De las Leyes",
-     "f": 1
+     "f": 1,
+     "n": 13
     },
     {
      "id": "l2-t3",
      "t": "Título 3. Del Consejo del Reí",
-     "f": 1
+     "f": 1,
+     "n": 4
     },
     {
      "id": "l2-t4",
      "t": "Título 4. Del Consejo del Rei",
-     "f": 1
+     "f": 1,
+     "n": 61
     },
     {
      "id": "l2-t5",
      "t": "Título 5. De los Presidentes , i 01dores",
-     "f": 1
+     "f": 1,
+     "n": 64
     },
     {
      "id": "l2-t6",
      "t": "Título 6. De los Alcaldes de la Casa , i Corte",
-     "f": 1
+     "f": 1,
+     "n": 14
     },
     {
      "id": "l2-t7",
      "t": "Título 7. De los Juzgados de Provincia de los Alcaldes",
-     "f": 1
+     "f": 1,
+     "n": 55
     },
     {
      "id": "l2-t8",
      "t": "Título 8. De los Juzgados de Provincia de los Alcaldes",
-     "f": 1
+     "f": 1,
+     "n": 1
     },
     {
      "id": "l2-t9",
      "t": "Título 9. De la visitacion que los del Consejo, i 01dores, &c",
-     "f": 1
+     "f": 1,
+     "n": 6
     },
     {
      "id": "l2-t10",
      "t": "Título 10. De la recusacion de los del Consejo, i Presidente, &c",
-     "f": 1
+     "f": 1,
+     "n": 21
     },
     {
      "id": "l2-t11",
      "t": "Título 11. De los Alcaldes de los Hijosdalgo",
-     "f": 1
+     "f": 1,
+     "n": 39
     },
     {
      "id": "l2-t12",
      "t": "Título 12. De los Procuradores Fiscales",
-     "f": 1
+     "f": 1,
+     "n": 10
     },
     {
      "id": "l2-t13",
      "t": "Título 13. De les Procuradores Fiscales",
-     "f": 1
+     "f": 1,
+     "n": 8
     },
     {
      "id": "l2-t14",
      "t": "Título 14. De los Receptores de penas de Camara",
-     "f": 1
+     "f": 1,
+     "n": 9
     },
     {
      "id": "l2-t15",
      "t": "Título 15. Del Registrador, i Chanciller del Sello",
-     "f": 1
+     "f": 2,
+     "n": 20
     },
     {
      "id": "l2-t16",
      "t": "Título 16. De los Abogados",
-     "f": 1
+     "f": 2,
+     "n": 25
     },
     {
      "id": "l2-t17",
      "t": "Títulos 17–18. De los Relatores",
-     "f": 2
+     "f": 2,
+     "n": 30
     },
     {
      "id": "l2-t19",
      "t": "Título 19. De los Escrivanos de Camara de los Consejos",
-     "f": 2
+     "f": 2,
+     "n": 14
     },
     {
      "id": "l2-t20",
      "t": "Título 20. De los Escrivanos de Camara de las Audiencias",
-     "f": 2
+     "f": 2,
+     "n": 43
     },
     {
      "id": "l2-t21",
      "t": "Título 21. De los Escrivanos del Crimen",
-     "f": 2
+     "f": 2,
+     "n": 10
     },
     {
      "id": "l2-t22",
      "t": "Título 22. De los Receptores",
-     "f": 2
+     "f": 2,
+     "n": 49
     }
    ]
   },
@@ -182,67 +212,80 @@
     {
      "id": "l3-t1",
      "t": "Título 1. De la Audiencia de Galicia",
-     "f": 2
+     "f": 2,
+     "n": 41
     },
     {
      "id": "l3-t2",
      "t": "Título 2. Del Regente, i Jueces de la Audiencia de Sevilla",
-     "f": 2
+     "f": 2,
+     "n": 28
     },
     {
      "id": "l3-t3",
      "t": "Título 3. De los Adelantados , i Merinos",
-     "f": 2
+     "f": 2,
+     "n": 25
     },
     {
      "id": "l3-t4",
      "t": "Título 4. De los Adelantados, i Merinos",
-     "f": 2
+     "f": 2,
+     "n": 49
     },
     {
      "id": "l3-t5",
      "t": "Título 5. De los Assistentes , i Corregidores",
-     "f": 2
+     "f": 2,
+     "n": 16
     },
     {
      "id": "l3-t6",
      "t": "Título 6. De la Instruc~ion , i leyes de los Assistentes, ~c",
-     "f": 2
+     "f": 2,
+     "n": 36
     },
     {
      "id": "l3-t7",
      "t": "Títulos 7–8. De las Residenci:1s , i Jueces",
-     "f": 2
+     "f": 2,
+     "n": 7
     },
     {
      "id": "l3-t9",
      "t": "Títulos 9–10. De los Alcaldes Ordinarios, i Delegados",
-     "f": 2
+     "f": 2,
+     "n": 24
     },
     {
      "id": "l3-t11",
      "t": "Títulos 11–12. De los Alcaldes de Saca.s",
-     "f": 2
+     "f": 2,
+     "n": 7
     },
     {
      "id": "l3-t13",
      "t": "Título 13. De la J urisdiciop del Prior, í Consules",
-     "f": 2
+     "f": 2,
+     "n": 2
     },
     {
      "id": "l3-t14",
      "t": "Título 14. Del Presidente, i Concejo de la Mesta, &c",
-     "f": 2
+     "f": 2,
+     "n": 3
     },
     {
      "id": "l3-t15",
      "t": "Título 15. De los Aposentadores",
-     "f": 2
+     "f": 2,
+     "n": 15
     },
     {
      "id": "l3-t16",
      "t": "Título 16. De los Protomedicos, i Examinadores",
-     "f": 2
+     "f": 2,
+     "n": 12
     }
    ]
   },
@@ -253,92 +296,110 @@
     {
      "id": "l4-t1",
      "t": "Título 1. De la Jurisdicion Real",
-     "f": 2
+     "f": 3,
+     "n": 13
     },
     {
      "id": "l4-t2",
      "t": "Título 2. De los Emplazamientos",
-     "f": 2
+     "f": 3,
+     "n": 4
     },
     {
      "id": "l4-t3",
      "t": "Títulos 3–4. De los Emplaz1mientos",
-     "f": 2
+     "f": 3,
+     "n": 9
     },
     {
      "id": "l4-t5",
      "t": "Título 5. De las Excepciones",
-     "f": 2
+     "f": 3,
+     "n": 4
     },
     {
      "id": "l4-t6",
      "t": "Títulos 6–8. De los testigos, i de las pruebas, &c",
-     "f": 2
+     "f": 3,
+     "n": 12
     },
     {
      "id": "l4-t9",
      "t": "Título 9",
-     "f": 2
+     "f": 3,
+     "n": 4
     },
     {
      "id": "l4-t10",
      "t": "Título 10",
-     "f": 2
+     "f": 3,
+     "n": 2
     },
     {
      "id": "l4-t11",
      "t": "Títulos 11–13. De la restitucion de los despojados",
-     "f": 2
+     "f": 3,
+     "n": 12
     },
     {
      "id": "l4-t14",
      "t": "Títulos 14–16. De las Próvisiones, i Cedulas, &c",
-     "f": 2
+     "f": 3,
+     "n": 22
     },
     {
      "id": "l4-t17",
      "t": "Títulos 17–18. De las Apelaciones",
-     "f": 3
+     "f": 3,
+     "n": 19
     },
     {
      "id": "l4-t19",
      "t": "Título 19. De las Suplicaciones",
-     "f": 3
+     "f": 3,
+     "n": 4
     },
     {
      "id": "l4-t20",
      "t": "Título 20. De la segunda suplicacion, &c",
-     "f": 3
+     "f": 3,
+     "n": 11
     },
     {
      "id": "l4-t21",
      "t": "Títulos 21–22. De las entreg;;s, i execuciones",
-     "f": 3
+     "f": 3,
+     "n": 24
     },
     {
      "id": "l4-t23",
      "t": "Títulos 23–24. De los Alguaciles de Corte , i Chancilleri:!s, &c",
-     "f": 3
+     "f": 3,
+     "n": 26
     },
     {
      "id": "l4-t25",
      "t": "Título 25. De los Escrivanos de Concejo, i Púl>Jicos",
-     "f": 3
+     "f": 3,
+     "n": 24
     },
     {
      "id": "l4-t26",
      "t": "Título 26. Del Arancel de los Escrivanos Publicos",
-     "f": 3
+     "f": 3,
+     "n": 1
     },
     {
      "id": "l4-t27",
      "t": "Títulos 27–29. Del Arancel de los Escrivanos PlÍblicos",
-     "f": 3
+     "f": 3,
+     "n": 2
     },
     {
      "id": "l4-t30",
      "t": "Título 30. Del Arancel de los derechos de Alguaciles, &c",
-     "f": 3
+     "f": 3,
+     "n": 12
     }
    ]
   },
@@ -349,107 +410,128 @@
     {
      "id": "l5-t2",
      "t": "Títulos 2–3. De las mugeres casad;1s i solteras",
-     "f": 3
+     "f": 3,
+     "n": 8
     },
     {
      "id": "l5-t4",
      "t": "Título 4. De los Testamentos, i Comissarios, &c",
-     "f": 3
+     "f": 3,
+     "n": 12
     },
     {
      "id": "l5-t5",
      "t": "Título 5. De los Lutos, i Cera que se pueden traer, &c",
-     "f": 3
+     "f": 3,
+     "n": 2
     },
     {
      "id": "l5-t6",
      "t": "Título 6. De las mejoras de tercio, i quinto",
-     "f": 3
+     "f": 3,
+     "n": 17
     },
     {
      "id": "l5-t7",
      "t": "Títulos 7–8. De los Mayorazgos",
-     "f": 3
+     "f": 3,
+     "n": 11
     },
     {
      "id": "l5-t9",
      "t": "Título 9. De las ganancias entre marido , i muger",
-     "f": 3
+     "f": 3,
+     "n": 3
     },
     {
      "id": "l5-t10",
      "t": "Título 10. De las donaciones, i mercedes",
-     "f": 3
+     "f": 3,
+     "n": 17
     },
     {
      "id": "l5-t11",
      "t": "Título 11. De las ventas, i compras, i retratos, &c",
-     "f": 3
+     "f": 3,
+     "n": 14
     },
     {
      "id": "l5-t12",
      "t": "Título 12. De la venta de brocados, sedas, paños, &c",
-     "f": 3
+     "f": 3,
+     "n": 27
     },
     {
      "id": "l5-t13",
      "t": "Título 13",
-     "f": 3
+     "f": 3,
+     "n": 6
     },
     {
      "id": "l5-t14",
      "t": "Título 14. De los Regatones",
-     "f": 3
+     "f": 3,
+     "n": 9
     },
     {
      "id": "l5-t15",
      "t": "Título 15. De los Contratos d~ Censo",
-     "f": 3
+     "f": 3,
+     "n": 21
     },
     {
      "id": "l5-t16",
      "t": "Título 16. De los contratos, obligaciones, i fianzas , &e",
-     "f": 3
+     "f": 3,
+     "n": 8
     },
     {
      "id": "l5-t17",
      "t": "Títulos 17–18. De los Cambios, i Cambiadores, i Corredores, &c",
-     "f": 3
+     "f": 3,
+     "n": 29
     },
     {
      "id": "l5-t19",
      "t": "Título 19",
-     "f": 3
+     "f": 3,
+     "n": 4
     },
     {
      "id": "l5-t20",
      "t": "Título 20. De las Casas de la Moneda, i sus Oficiales, &c",
-     "f": 3
+     "f": 3,
+     "n": 2
     },
     {
      "id": "l5-t21",
      "t": "Título 21. De las Ordenanzas que han de guardar, &c",
-     "f": 3
+     "f": 4,
+     "n": 73
     },
     {
      "id": "l5-t22",
      "t": "Título 22. Del marco , i peso con que se ha de pesar el C>fO ~ &c",
-     "f": 3
+     "f": 4,
+     "n": 18
     },
     {
      "id": "l5-t23",
      "t": "Título 23. Del Contraste , i Fiel Público",
-     "f": 3
+     "f": 4,
+     "n": 4
     },
     {
      "id": "l5-t24",
      "t": "Título 24. De los Plateros, i Doradores",
-     "f": 3
+     "f": 4,
+     "n": 6
     },
     {
      "id": "l5-t25",
      "t": "Título 25. De la tassa del Pan",
-     "f": 3
+     "f": 4,
+     "n": 7
     }
    ]
   },
@@ -460,37 +542,44 @@
     {
      "id": "l6-t1",
      "t": "Título 1. De los Cavalleros",
-     "f": 4
+     "f": 4,
+     "n": 10
     },
     {
      "id": "l6-t2",
      "t": "Título 2. De los I-líjosdalgo",
-     "f": 4
+     "f": 4,
+     "n": 4
     },
     {
      "id": "l6-t3",
      "t": "Título 3. De lo que los Hijosdalgo, i otras personas, &c",
-     "f": 4
+     "f": 4,
+     "n": 7
     },
     {
      "id": "l6-t4",
      "t": "Título 4",
-     "f": 4
+     "f": 4,
+     "n": 6
     },
     {
      "id": "l6-t5",
      "t": "Título 5. De los Castillos, i Fortalezas, i Muros",
-     "f": 4
+     "f": 4,
+     "n": 19
     },
     {
      "id": "l6-t6",
      "t": "Título 6. De las Armas",
-     "f": 4
+     "f": 4,
+     "n": 11
     },
     {
      "id": "l6-t7",
      "t": "Título 7. De las cosas prohibidas sacar del Reino, &c",
-     "f": 4
+     "f": 4,
+     "n": 87
     }
    ]
   },
@@ -501,22 +590,26 @@
     {
      "id": "l7-t1",
      "t": "Título 1. De los Ayuntamientos de los Concejos, &c",
-     "f": 4
+     "f": 4,
+     "n": 7
     },
     {
      "id": "l7-t2",
      "t": "Título 2. De la guarda que se ha de hacer a las Ciudades, &c",
-     "f": 4
+     "f": 4,
+     "n": 12
     },
     {
      "id": "l7-t3",
      "t": "Títulos 3–4. Del obraje de los paños",
-     "f": 4
+     "f": 5,
+     "n": 164
     },
     {
      "id": "l7-t5",
      "t": "Título 5. De los paños vervies , i estambrados , &c",
-     "f": 5
+     "f": 5,
+     "n": 77
     }
    ]
   },
@@ -527,27 +620,32 @@
     {
      "id": "l8-t2",
      "t": "Títulos 2–3. De los Judíos, i Moros, i Rescatados, &c",
-     "f": 5
+     "f": 5,
+     "n": 17
     },
     {
      "id": "l8-t4",
      "t": "Títulos 4–5. De los Descomulgados",
-     "f": 5
+     "f": 5,
+     "n": 2
     },
     {
      "id": "l8-t6",
      "t": "Título 6. De los juegos, i jugadores dellos",
-     "f": 5
+     "f": 5,
+     "n": 9
     },
     {
      "id": "l8-t7",
      "t": "Título 7. De los juegos, i jugadores dellos",
-     "f": 5
+     "f": 5,
+     "n": 0
     },
     {
      "id": "l8-t8",
      "t": "Título 8. De las penas de bienes pertenescientes, &c",
-     "f": 5
+     "f": 6,
+     "n": 120
     }
    ]
   },
@@ -558,47 +656,56 @@
     {
      "id": "l9-t1",
      "t": "Título 1. De los Contadores Mayores, i 01dores, &c",
-     "f": 5
+     "f": 6,
+     "n": 15
     },
     {
      "id": "l9-t2",
      "t": "Título 2. De las Ordenanzas de la Contadurh Mayor, &c",
-     "f": 5
+     "f": 6,
+     "n": 3
     },
     {
      "id": "l9-t3",
      "t": "Título 3. De las diligencias que los Contadores, &c",
-     "f": 5
+     "f": 6,
+     "n": 9
     },
     {
      "id": "l9-t4",
      "t": "Título 4",
-     "f": 5
+     "f": 6,
+     "n": 5
     },
     {
      "id": "l9-t5",
      "t": "Título 5. De los Contadores Mayores de Cuentas, &c",
-     "f": 5
+     "f": 6,
+     "n": 30
     },
     {
      "id": "l9-t6",
      "t": "Título 6. De los derechos de los Contadores , &c",
-     "f": 5
+     "f": 6,
+     "n": 17
     },
     {
      "id": "l9-t7",
      "t": "Título 7. De la orden judicial en los negocios , &c",
-     "f": 6
+     "f": 6,
+     "n": 19
     },
     {
      "id": "l9-t8",
      "t": "Título 8. De las Rentas Reales, i de que ninguna, &c",
-     "f": 6
+     "f": 6,
+     "n": 4
     },
     {
      "id": "l9-t9",
      "t": "Título 9. De los diezmos de los Puertos secos , &c",
-     "f": 7
+     "f": 7,
+     "n": 242
     }
    ]
   },
@@ -609,27 +716,32 @@
     {
      "id": "a1-t2",
      "t": "Título 2. De la libertad , i esse ndon de las Iglesias, i Monasterios, &c",
-     "f": 8
+     "f": 8,
+     "n": 0
     },
     {
      "id": "a1-t3",
      "t": "Títulos 3–5. De los Prelados , i Cl erigos , sus beneficios , i libertades, &c",
-     "f": 8
+     "f": 8,
+     "n": 0
     },
     {
      "id": "a1-t6",
      "t": "Título 6. Del Patronazgo Real , i de los otros Patrones, &c",
-     "f": 8
+     "f": 8,
+     "n": 0
     },
     {
      "id": "a1-t7",
      "t": "Título 7. De los Estudios Generales, Reélor, i Maestre-Escuela, &c",
-     "f": 8
+     "f": 8,
+     "n": 0
     },
     {
      "id": "a1-t8",
      "t": "Título 8. De los Jueces Conservadores , i otros Jueces Eclesiasticos",
-     "f": 8
+     "f": 8,
+     "n": 0
     }
    ]
   },
@@ -640,82 +752,98 @@
     {
      "id": "a2-t1",
      "t": "Títulos 1–3. De las Leyes",
-     "f": 8
+     "f": 8,
+     "n": 0
     },
     {
      "id": "a2-t4",
      "t": "Títulos 4–5. Del Consejo del Rei",
-     "f": 8
+     "f": 8,
+     "n": 0
     },
     {
      "id": "a2-t6",
      "t": "Título 6. De los Alcaldes de la Casa, i Coree del Rei",
-     "f": 8
+     "f": 8,
+     "n": 0
     },
     {
      "id": "a2-t7",
      "t": "Títulos 7–9. De los Juzgados de Provincia de los Alcaldes de Corte, &c",
-     "f": 8
+     "f": 8,
+     "n": 0
     },
     {
      "id": "a2-t10",
      "t": "Títulos 10–12. De la recusacion de los del Comejo ; i Presidentes , i Oidores , &c",
-     "f": 8
+     "f": 8,
+     "n": 0
     },
     {
      "id": "a2-t13",
      "t": "Título 13. De los Procuradores Fiscales del Consejo , i Audiencias, &c",
-     "f": 8
+     "f": 8,
+     "n": 0
     },
     {
      "id": "a2-t14",
      "t": "Título 14. De los Receptores de penas de Camara de las Audiencias , &c",
-     "f": 8
+     "f": 8,
+     "n": 0
     },
     {
      "id": "a2-t15",
      "t": "Título 15. Del Registrador, i Chanciller del Sello, que residen en el Consejo, &c",
-     "f": 8
+     "f": 8,
+     "n": 0
     },
     {
      "id": "a2-t16",
      "t": "Título 16. De los Abogados de Corre , i Chancilledas, &c",
-     "f": 8
+     "f": 8,
+     "n": 0
     },
     {
      "id": "a2-t17",
      "t": "Títulos 17–18. De los Secretarios que libran con el Rei",
-     "f": 8
+     "f": 8,
+     "n": 0
     },
     {
      "id": "a2-t19",
      "t": "Título 19. De los Escrivanos de Cama.ra del Consejo , i de los derechos) &c",
-     "f": 8
+     "f": 8,
+     "n": 0
     },
     {
      "id": "a2-t20",
      "t": "Título 20. De los Escrivanos de Camara de las Audiencias, &c",
-     "f": 8
+     "f": 8,
+     "n": 0
     },
     {
      "id": "a2-t21",
      "t": "Título 21. De los Receptores Ordinarios , i Acrecenudores, &c",
-     "f": 8
+     "f": 9,
+     "n": 0
     },
     {
      "id": "a2-t22",
      "t": "Título 22. De los Receptores Ordinarios, i Acrecentadores, &c",
-     "f": 8
+     "f": 9,
+     "n": 0
     },
     {
      "id": "a2-t23",
      "t": "Título 23. De la cass:1cicn de hs probanzas fechas en los Consejos , &c",
-     "f": 8
+     "f": 9,
+     "n": 0
     },
     {
      "id": "a2-t24",
      "t": "Título 24. De los Procuradores de las ·Audiencias , i Cbancilledas",
-     "f": 8
+     "f": 9,
+     "n": 0
     }
    ]
   },
@@ -726,37 +854,44 @@
     {
      "id": "a3-t1",
      "t": "Título 1. De la Audiencia de Galicia , i Oficiales de ella, &c",
-     "f": 9
+     "f": 9,
+     "n": 0
     },
     {
      "id": "a3-t2",
      "t": "Título 2. Del Regente, i Jueces de la Audiencia de los Grados de Sevilla, &c",
-     "f": 9
+     "f": 9,
+     "n": 0
     },
     {
      "id": "a3-t3",
      "t": "Títulos 3–4. De la Audiencia, i JL1zgado de Cana.rfa , i de las siere Islas",
-     "f": 9
+     "f": 9,
+     "n": 0
     },
     {
      "id": "a3-t5",
      "t": "Título 5. De los Assiscentes, i Corregido.res",
-     "f": 9
+     "f": 9,
+     "n": 0
     },
     {
      "id": "a3-t6",
      "t": "Título 6. De la lnstruccion , i Leyes de Los Assisremes , Governa.dores, &c",
-     "f": 9
+     "f": 9,
+     "n": 0
     },
     {
      "id": "a3-t7",
      "t": "Títulos 7–8. De las ResiJencfas , i Jueces que 1as han de ir a tom:lr",
-     "f": 9
+     "f": 9,
+     "n": 0
     },
     {
      "id": "a3-t9",
      "t": "Título 9. De los Boticarios",
-     "f": 9
+     "f": 9,
+     "n": 0
     }
    ]
   },
@@ -767,7 +902,8 @@
     {
      "id": "a4-t1",
      "t": "Título 1. De los Alguaciles de Corte , i Chancilledas",
-     "f": 9
+     "f": 9,
+     "n": 1
     }
    ]
   },
@@ -778,7 +914,8 @@
     {
      "id": "a5-t1",
      "t": "Título 1. De las Ordenanzas, que han de guardar los Oficiales, &c",
-     "f": 10
+     "f": 10,
+     "n": 0
     }
    ]
   },
@@ -789,22 +926,26 @@
     {
      "id": "a6-t4",
      "t": "Títulos 4–5. De los Vassallos de los Reyes , &c",
-     "f": 10
+     "f": 10,
+     "n": 0
     },
     {
      "id": "a6-t6",
      "t": "Título 6. De las Armas",
-     "f": 10
+     "f": 10,
+     "n": 0
     },
     {
      "id": "a6-t7",
      "t": "Títulos 7–9. De los Embaxadores",
-     "f": 10
+     "f": 11,
+     "n": 0
     },
     {
      "id": "a6-t10",
      "t": "Título 10. De las Guias, i Lievas de hombres 1 i de besrfas, &c",
-     "f": 11
+     "f": 11,
+     "n": 1
     }
    ]
   },
@@ -815,7 +956,8 @@
     {
      "id": "a7-t3",
      "t": "Título 3. De los Trages, i Vestidos",
-     "f": 11
+     "f": 11,
+     "n": 0
     }
    ]
   },
@@ -826,37 +968,44 @@
     {
      "id": "a9-t2",
      "t": "Título 2. De las Ordenanzas de la Conradmh 'Mayor, &c",
-     "f": 11
+     "f": 11,
+     "n": 0
     },
     {
      "id": "a9-t3",
      "t": "Títulos 3–5. De las diligencias, que los Contadores han de hacer, &c",
-     "f": 11
+     "f": 11,
+     "n": 0
     },
     {
      "id": "a9-t6",
      "t": "Título 6. Del Arancel de los derechos, que han de llevar el .Mayordomo, &c",
-     "f": 11
+     "f": 11,
+     "n": 0
     },
     {
      "id": "a9-t7",
      "t": "Título 7. De las Rentas Reale~ ~ i que ninguna persona las usurpe , &c",
-     "f": 11
+     "f": 11,
+     "n": 0
     },
     {
      "id": "a9-t8",
      "t": "Título 8. De las Remas Reales, i que ninguna persona las usurpe, &c",
-     "f": 11
+     "f": 11,
+     "n": 0
     },
     {
      "id": "a9-t9",
      "t": "Título 9. De hs condiciones generales para arrendar las Rentas Reales",
-     "f": 11
+     "f": 11,
+     "n": 0
     },
     {
      "id": "a9-t10",
      "t": "Título 10. De que todas las personas séan obligadas l pagarla alca va.la, &c",
-     "f": 11
+     "f": 11,
+     "n": 0
     }
    ]
   }

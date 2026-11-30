@@ -15,7 +15,7 @@
    }
   ]
  },
- "notes": "The text is uncorrected OCR from the scanned edition, so it contains recognition errors, and the notes printed at the foot of the original pages are mixed into it. Check any passage against the scan before quoting it. Page markers show the position in the source PDF. The article numbers printed in the text are often misread. Titles are located by their headings, so some titles are merged and shown as ranges.",
+ "notes": "The text is uncorrected OCR from the scanned edition, so it contains recognition errors, and the notes printed at the foot of the original pages are mixed into it. Check any passage against the scan before quoting it. Page markers show the position in the source PDF. The article numbers printed in the text are often misread. Titles are located by their headings, so some titles are merged and shown as ranges. Automatic correction was applied (see About): spacing, split words and clear single-letter errors. Check any passage against the scan before quoting it.",
  "quality": "ocr",
  "parts": [
   {
@@ -25,7 +25,8 @@
     {
      "id": "pre-t0",
      "t": "Law of 17 June 1870 authorising the code",
-     "f": 1
+     "f": 1,
+     "n": 0
     }
    ]
   },
@@ -36,27 +37,32 @@
     {
      "id": "l1-t1",
      "t": "Título 1: De los delitos y faltas, y de las circunstancias que eximen de responsabilidad criminal, la atenúan o la agravan",
-     "f": 1
+     "f": 1,
+     "n": 7
     },
     {
      "id": "l1-t2",
      "t": "Título 2: De las personas responsables de los delitos y faltas",
-     "f": 1
+     "f": 1,
+     "n": 9
     },
     {
      "id": "l1-t3",
      "t": "Título 3: De las penas",
-     "f": 1
+     "f": 1,
+     "n": 86
     },
     {
      "id": "l1-t4",
      "t": "Títulos 4–5: De la responsabilidad civil; De las penas en que incurren los que quebrantan las sentencias y los que durante una condena delinquen de nuevo",
-     "f": 1
+     "f": 1,
+     "n": 7
     },
     {
      "id": "l1-t6",
      "t": "Título 6: De la extinción de la responsabilidad penal",
-     "f": 1
+     "f": 1,
+     "n": 4
     }
    ]
   },
@@ -67,57 +73,68 @@
     {
      "id": "l2-t1",
      "t": "Título 1: Delitos contra la seguridad exterior del Estado",
-     "f": 1
+     "f": 1,
+     "n": 21
     },
     {
      "id": "l2-t2",
      "t": "Título 2: Delitos contra la Constitución",
-     "f": 1
+     "f": 1,
+     "n": 51
     },
     {
      "id": "l2-t3",
      "t": "Títulos 3–4: Delitos contra el orden público; De las falsedades",
-     "f": 1
+     "f": 1,
+     "n": 40
     },
     {
      "id": "l2-t5",
      "t": "Títulos 5–7: De la infracción de las leyes sobre inhumaciones, de la violación de sepulturas y de los delitos contra la salud pública; De los juegos y rifas; De los delitos de los empleados públicos en el ejercicio de sus cargos",
-     "f": 1
+     "f": 1,
+     "n": 59
     },
     {
      "id": "l2-t8",
      "t": "Título 8: Delitos contra las personas",
-     "f": 1
+     "f": 1,
+     "n": 29
     },
     {
      "id": "l2-t9",
      "t": "Título 9: Delitos contra la honestidad",
-     "f": 1
+     "f": 1,
+     "n": 17
     },
     {
      "id": "l2-t10",
      "t": "Título 10: De los delitos contra el honor",
-     "f": 1
+     "f": 1,
+     "n": 15
     },
     {
      "id": "l2-t11",
      "t": "Título 11: Delitos contra el estado civil de las personas",
-     "f": 1
+     "f": 1,
+     "n": 12
     },
     {
      "id": "l2-t12",
      "t": "Títulos 12–13: De los delitos contra la libertad y seguridad; De los delitos contra la propiedad",
-     "f": 1
+     "f": 1,
+     "n": 74
     },
     {
      "id": "l2-t14",
      "t": "Título 14: De la imprudencia temeraria",
-     "f": 1
+     "f": 1,
+     "n": 0
     },
     {
      "id": "l2-t15",
      "t": "Título 15: Disposiciones generales",
-     "f": 1
+     "f": 1,
+     "n": 2
     }
    ]
   },
@@ -128,22 +145,26 @@
     {
      "id": "l3-t1",
      "t": "Título 1: De las faltas de imprenta y contra el orden público",
-     "f": 1
+     "f": 1,
+     "n": 10
     },
     {
      "id": "l3-t2",
      "t": "Título 2: De las faltas contra los intereses generales y régimen de las poblaciones",
-     "f": 1
+     "f": 1,
+     "n": 8
     },
     {
      "id": "l3-t3",
      "t": "Títulos 3–4: De las faltas contra las personas; De las faltas contra la propiedad",
-     "f": 1
+     "f": 1,
+     "n": 14
     },
     {
      "id": "l3-t5",
      "t": "Título 5: Disposiciones comunes á las faltas",
-     "f": 1
+     "f": 1,
+     "n": 7
     }
    ]
   }

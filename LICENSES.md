@@ -2,6 +2,8 @@
 
 This is a record of where each text came from and what rights questions remain. It is not legal advice.
 
+**Important change in this version.** The scanned works were automatically corrected and split into numbered provisions (see `data/corrections.tsv`). For the Siete Partidas, the Nueva Recopilación and the Recopilación de Indias, whose reprints carry a CC BY-NC-ND notice, this is a modification of the digitised text. The underlying 1807, 1775 and 18th-century texts are public domain, but the ND clause may not permit publishing a modified version of the reprints. Ask the BOE/RAH/CEPC, or replace those three with scans from older public-domain printings (for example Los Códigos españoles, 1847–51).
+
 ## Works with text on the site
 | Work | Source used | Rights note |
 |---|---|---|

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Corpus Iuris Antiquum</title>
-<meta name="description" content="A non-profit open library of Gratian’s Decretum and Spanish law from public-domain editions.">
+<meta name="description" content="Gratian's Decretum and the law of Spain, from public-domain editions.">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
 @font-face{font-family:"Pagella";src:url(fonts/Pagella-regular.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
@@ -14,344 +14,324 @@
 @font-face{font-family:"CinzelDec";src:url(fonts/CinzelDecorative-700.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"CinzelDec";src:url(fonts/CinzelDecorative-ext-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"CinzelDec";src:url(fonts/CinzelDecorative-ext-700.woff2) format("woff2");font-weight:700;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-:root{--fhead:"CinzelDec","Trajan Pro",Georgia,serif;--ftext:"Pagella","Book Antiqua",Palatino,"Palatino Linotype",Georgia,serif}
-:root{--bg:#e9e2d0;--panel:#f5f0e2;--ink:#2b1d15;--mute:#6b5a4a;--red:#8c2a1e;--gold:#a8791c;--line:#c9b98f;--on-red:#f5ecd6;--head:#8c2a1e;--hit:#efe0b4;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2b0a0c;--panel:#3d1214;--ink:#f3e6cc;--mute:#cfae98;--red:#a3262a;--gold:#e2b75a;--line:#6b2a28;--on-red:#f7ebd2;--head:#f0c987;--hit:#5a1c1c}}
-:root[data-theme="dark"]{--bg:#2b0a0c;--panel:#3d1214;--ink:#f3e6cc;--mute:#cfae98;--red:#a3262a;--gold:#e2b75a;--line:#6b2a28;--on-red:#f7ebd2;--head:#f0c987;--hit:#5a1c1c}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 var(--ftext)}
-h1,h2,h3,.cin{font-family:var(--fhead);letter-spacing:.06em;font-weight:700}
-a{color:var(--red)}
-button,input{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
-/* Greek key (meander) band */
-.meander{height:20px;background:
-url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='20' viewBox='0 0 40 20'><path d='M2 18V2h36v16H14V8h12v6' fill='none' stroke='%23c9a24a' stroke-width='2.5'/></svg>") repeat-x center/40px 20px,var(--red)}
-.hero{text-align:center;padding:2.2rem 1rem 1.6rem;background:radial-gradient(ellipse at top,var(--panel),var(--bg) 70%);border-bottom:3px double var(--gold)}
-.hero svg{width:92px;height:92px;color:var(--gold)}
-.hero h1{font-family:var(--fhead);font-size:clamp(1.7rem,6vw,3.1rem);margin:.3rem 0;color:var(--red);line-height:1.15}
-.hero .sub{font-style:italic;color:var(--mute);margin:0 auto;max-width:34em}
-.spqr{font-family:var(--fhead);color:var(--gold);letter-spacing:.35em;font-size:.8rem;margin-top:.8rem}
-main{max-width:980px;margin:0 auto;padding:1.4rem 1rem 3rem}
-.search{display:flex;gap:.5rem;max-width:640px;margin:0 auto 1rem;border:2px solid var(--gold);background:var(--panel);padding:.35rem .6rem;border-radius:2px;box-shadow:0 0 0 4px var(--bg),0 0 0 5px var(--line)}
-.search input{flex:1;min-width:0;border:0;background:transparent;font-size:1.05rem;outline:none}
-.search:focus-within{border-color:var(--red)}
-.tabs{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center;margin-bottom:1.2rem}
-.tabs button{font-family:var(--fhead);font-size:.78rem;letter-spacing:.08em;padding:.45rem .8rem;border:1px solid var(--gold);background:transparent;cursor:pointer}
-.tabs button[aria-pressed="true"]{background:var(--red);color:var(--on-red);border-color:var(--red)}
-.count{text-align:center;color:var(--mute);font-style:italic;margin:0 0 1rem}
-.grp{margin:2rem 0 .6rem;text-align:center}
-.grp h2{margin:0;color:var(--red);font-size:1.2rem}
-.grp p{margin:.2rem 0 0;color:var(--mute);font-style:italic;font-size:.95rem}
-.orn{color:var(--gold);letter-spacing:.5em;text-align:center;font-size:.9rem}
-.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:.9rem}
-.card{position:relative;text-align:left;background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--red);padding:.9rem 1rem .8rem 3.3rem;cursor:pointer;min-height:100px}
-.card:hover{border-color:var(--gold);border-top-color:var(--red)}
-.card .n{position:absolute;left:.7rem;top:.75rem;font-family:var(--fhead);color:var(--gold);font-size:1.05rem;width:2.1rem;text-align:center;border-right:1px solid var(--line);padding-right:.5rem}
-.card h3{margin:0;font-size:.95rem;line-height:1.35;color:var(--ink)}
-.card .d{display:block;color:var(--mute);font-size:.9rem;margin-top:.25rem}
-.tag{display:inline-block;margin-top:.35rem;font-size:.75rem;font-family:var(--fhead);letter-spacing:.06em;color:var(--gold)}
-.empty{text-align:center;color:var(--mute);padding:2rem 0;font-style:italic}
-/* reader */
-.reader{position:fixed;inset:0;z-index:20;background:rgba(10,6,3,.72);display:none;overflow:auto;padding:max(1rem,env(safe-area-inset-top,0px)) 1rem max(1rem,env(safe-area-inset-bottom,0px))}
-.reader.on{display:block}
-.sheet{max-width:760px;margin:0 auto;background:var(--panel);border:2px solid var(--gold);box-shadow:0 0 0 6px var(--panel),0 0 0 8px var(--red)}
-.sheet header{padding:1.4rem 1.4rem 1rem;text-align:center;border-bottom:3px double var(--gold)}
-.sheet h2{margin:.2rem 0;color:var(--red);font-size:1.5rem}
-.meta{color:var(--mute);font-style:italic}
-.body{padding:1.2rem 1.6rem}
-.body h3{font-size:.9rem;color:var(--gold);margin:1.2rem 0 .3rem}
-.latin{font-size:1.25rem;line-height:1.7;border-left:4px solid var(--red);padding:.2rem 0 .2rem 1rem;margin:.9rem 0}
-.latin small{display:block;font-family:var(--fhead);font-size:.72rem;color:var(--gold);letter-spacing:.1em;margin-bottom:.1rem}
-.todo{border:1px dashed var(--gold);padding:.7rem 1rem;color:var(--mute);font-style:italic}
-.close{float:right;margin:.6rem .7rem 0 0;border:1px solid var(--gold);background:transparent;cursor:pointer;font-family:var(--fhead);font-size:.75rem;padding:.3rem .7rem}
-footer{background:var(--red);color:var(--on-red);text-align:center;padding:1.2rem 1rem;font-size:.95rem}
-footer a{color:var(--on-red)}
-.theme{position:absolute;right:.8rem;top:.8rem;border:1px solid var(--gold);background:transparent;cursor:pointer;font-family:var(--fhead);font-size:.7rem;padding:.3rem .6rem}
-.hero{position:relative}
-mark{background:color-mix(in srgb,var(--gold) 40%,transparent);color:inherit}
-.hero h1,.grp h2,.sheet h2,a{color:var(--head)}
-footer a{color:var(--on-red)}
-.views{display:flex;flex-wrap:wrap;justify-content:center;gap:.3rem;margin:0 0 1rem;border-bottom:1px solid var(--line)}
-.views button{font-family:var(--fhead);font-size:.85rem;letter-spacing:.08em;padding:.5rem 1rem;border:0;border-bottom:3px solid transparent;background:transparent;cursor:pointer}
-.views button[aria-pressed="true"]{border-bottom-color:var(--gold);color:var(--head)}
-details{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--red);margin:.5rem 0}
-summary{cursor:pointer;padding:.6rem .9rem;font-family:var(--fhead);font-size:.9rem}
-summary .d{display:block;color:var(--mute);font:italic .85rem var(--ftext);letter-spacing:0}
-.leaf{display:block;width:100%;text-align:left;border:0;border-top:1px solid var(--line);background:transparent;padding:.45rem .9rem .45rem 1.4rem;cursor:pointer}
-.leaf:hover,.hit{background:var(--hit)}
-.leaf b,.row b{font-family:var(--fhead);color:var(--gold);font-weight:500;margin-right:.7rem}
-.row{padding:.35rem .6rem;border-top:1px solid var(--line)}
-.bar{text-align:center;margin-bottom:.6rem}
-.bar button{border:1px solid var(--gold);background:transparent;cursor:pointer;font-family:var(--fhead);font-size:.72rem;padding:.3rem .7rem}
-.gl dt{font-family:var(--fhead);color:var(--gold);margin-top:.9rem}
-.gl dd{margin:0}
-.dictum{border-left-color:var(--gold);font-style:italic}
-.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.4rem}
-.ph{padding:.5rem .9rem .2rem;font-family:var(--fhead);font-size:.8rem;color:var(--gold);border-top:1px solid var(--line)}
-.lnk{border:0;background:transparent;cursor:pointer;color:var(--head);text-decoration:underline;padding:0 .5rem 0 0}
-summary .lnk{font-family:var(--fhead);font-size:.9rem;text-decoration:none}
-.fit{display:flex;gap:.5rem;border:1px solid var(--gold);padding:.3rem .6rem;background:var(--bg)}
-.fit input{flex:1;min-width:0;border:0;background:transparent;outline:none}
-.hit-r{display:block;width:100%;text-align:left;border:0;border-top:1px solid var(--line);background:transparent;padding:.5rem .3rem;cursor:pointer}
-.hit-r span{color:var(--mute);font-size:.92rem}
-.hit-r:hover{background:var(--hit)}
-.unav{display:flex;flex-wrap:wrap;gap:.6rem;margin:.4rem 0 .8rem;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
-.tx,.dictum{margin:.5rem 0;line-height:1.7}
-.dictum{border-left:3px solid var(--gold);padding-left:.8rem;font-style:italic}
-.canonh{margin:1rem 0 .2rem;font-family:var(--fhead);color:var(--gold);font-weight:700}
-.sh{font-size:.9rem;color:var(--head);margin:1.1rem 0 .3rem}
-.art{margin:.5rem 0}
-.art b{font-family:var(--fhead);color:var(--gold);font-weight:500}
-.pg{font-family:var(--fhead);font-size:.68rem;color:var(--mute);text-align:right;border-top:1px dotted var(--line);margin:.9rem 0 .2rem;padding-top:.15rem}
-@media (max-width:520px){body{font-size:17px}.body{padding:1rem}}
-@media (prefers-reduced-motion:no-preference){.sheet{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(8px)}}}
-.card.static{cursor:default}
-.card.static:hover{border-color:var(--line)}
-.card p{margin:.35rem 0 0;font-size:.92rem;color:var(--mute)}
-.reader a{overflow-wrap:anywhere}
+:root{--fhead:"CinzelDec","Trajan Pro",Georgia,serif;--ftext:"Pagella","Book Antiqua",Palatino,"Palatino Linotype",Georgia,serif;--fs:18px;--bg:#f6f1e3;--panel:#ece4d0;--ink:#2b1d15;--mute:#6b5a4a;--red:#8c2a1e;--gold:#a8791c;--line:#cdbf98;--on-red:#f5ecd6;--head:#8c2a1e;--hit:#efe0b4;--hh:58px;box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2b0a0c;--panel:#3a1214;--ink:#f3e6cc;--mute:#cfae98;--red:#a3262a;--gold:#e2b75a;--line:#6b2a28;--on-red:#f7ebd2;--head:#f0c987;--hit:#5a1c1c}}
+:root[data-theme="dark"]{--bg:#2b0a0c;--panel:#3a1214;--ink:#f3e6cc;--mute:#cfae98;--red:#a3262a;--gold:#e2b75a;--line:#6b2a28;--on-red:#f7ebd2;--head:#f0c987;--hit:#5a1c1c}
+*{box-sizing:border-box}html{scroll-padding-top:calc(var(--hh) + 10px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--fs)/1.65 var(--ftext)}
+a{color:var(--head)}button,input,select{font:inherit;color:inherit}:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--bg);padding:.4rem;z-index:99}
+.top{position:sticky;top:0;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .9rem;min-height:var(--hh);padding:.4rem 1rem;padding-top:calc(.4rem + env(safe-area-inset-top,0px));background:var(--red);color:var(--on-red);border-bottom:3px solid var(--gold)}
+.brand{font-family:var(--fhead);font-weight:700;letter-spacing:.05em;color:var(--on-red);text-decoration:none;font-size:1.05rem}.brand small{font-family:var(--ftext);font-weight:400;opacity:.8;letter-spacing:0}
+#sf{display:flex;flex:1;min-width:230px;max-width:560px;gap:.3rem}#q{flex:1;min-width:0;padding:.3rem .6rem;border:1px solid var(--gold);background:var(--bg);color:var(--ink)}#scope{max-width:11rem;padding:.3rem;border:1px solid var(--gold);background:var(--bg);color:var(--ink)}
+#sf button,.tools button,#sidebtn{border:1px solid var(--gold);background:transparent;color:var(--on-red);cursor:pointer;padding:.25rem .6rem}
+.tools{display:flex;align-items:center;gap:.4rem;font-size:.85rem;flex-wrap:wrap}.tools a{color:var(--on-red)}.tools label{display:flex;gap:.25rem;align-items:center}
+#sidebtn{display:none}
+.layout{display:grid;grid-template-columns:330px minmax(0,1fr)}
+#side{position:sticky;top:var(--hh);height:calc(100vh - var(--hh));overflow:auto;background:var(--panel);border-right:1px solid var(--line);padding:.6rem .5rem 3rem;font-size:.92rem}
+#side details{margin:0}#side summary{cursor:pointer;padding:.2rem .3rem}#side summary a{text-decoration:none}
+.tg>summary{font-family:var(--fhead);font-size:.8rem;color:var(--gold);letter-spacing:.06em;margin-top:.6rem}
+details.tx{margin-left:.4rem}details.tx>summary{font-weight:700}details.tp{margin-left:.7rem}details.tp>summary{color:var(--mute)}
+a.tu,a.tw{display:block;padding:.12rem .4rem .12rem 1.2rem;text-decoration:none;color:var(--ink);line-height:1.35}a.tw{margin-left:.5rem;padding-left:.4rem}a.ph{font-style:italic;color:var(--mute)}
+a.tu:hover,a.tw:hover{background:var(--hit)}a.on{background:var(--hit);font-weight:700;border-left:3px solid var(--gold)}
+main{padding:1.2rem 1.6rem 4rem;max-width:56rem;min-width:0}
+h1,h2,h3{font-family:var(--fhead);color:var(--head);letter-spacing:.03em;line-height:1.3}h1{font-size:1.55rem;margin:.3rem 0 .8rem}h2{font-size:1.2rem;margin:1.6rem 0 .4rem;border-bottom:1px solid var(--line)}h3{font-size:1rem}
+.crumb{font-size:.85rem;color:var(--mute);margin:0}.lead{font-size:1.08rem}.meta,.small{color:var(--mute);font-size:.9rem}.cnt{color:var(--mute);font-size:.8rem}
+.note{border-left:4px solid var(--gold);background:var(--panel);padding:.5rem .8rem;margin:.8rem 0}
+dl.mt{display:grid;grid-template-columns:7rem 1fr;gap:.2rem .8rem;margin:.6rem 0}dl.mt dt{color:var(--mute)}dl.mt dd{margin:0}
+table.cat{width:100%;border-collapse:collapse;font-size:.92rem;margin:.4rem 0}table.cat th,table.cat td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:.35rem .5rem}table.cat th{font-family:var(--fhead);font-size:.75rem;color:var(--gold);letter-spacing:.05em}
+ol.toc{columns:2;column-gap:2rem;padding-left:1.4rem}ol.toc li{margin:.15rem 0;break-inside:avoid}
+.inw{display:flex;gap:.4rem;margin:1rem 0}.inw input{flex:1;padding:.35rem .6rem;border:1px solid var(--gold);background:var(--panel)}.inw button{border:1px solid var(--gold);background:var(--red);color:var(--on-red);padding:.3rem .9rem;cursor:pointer}
+.star{border:0;background:transparent;cursor:pointer;color:var(--gold);font-size:1rem;padding:0 .3rem}.star.rm{font-size:.8rem;text-decoration:underline;color:var(--head)}
+.prov{margin:1.3rem 0;padding-top:.6rem;border-top:1px solid var(--line)}.pn{margin:0 0 .3rem;font-size:1rem}.pn a{text-decoration:none}
+.rub{font-style:italic;font-weight:700;margin:.3rem 0}.tx,.dictum{margin:.55rem 0;text-align:justify;hyphens:auto}.dictum{border-left:3px solid var(--gold);padding-left:.8rem;font-style:italic}
+.canon{margin:.8rem 0 .2rem;font-family:var(--fhead);color:var(--gold);font-weight:700}.sh{font-family:var(--fhead);font-size:.85rem;color:var(--head);margin:1rem 0 .3rem}
+.pgm{display:none;float:right;clear:right;font-family:var(--fhead);font-size:.62rem;color:var(--mute);margin-left:.5rem}.showpg .pgm{display:inline}
+.unav{display:flex;justify-content:space-between;gap:1rem;margin:.8rem 0;font-size:.92rem}
+.jump{margin:.6rem 0;background:var(--panel);padding:.4rem .7rem}.jump summary{cursor:pointer}.jump p{margin:.4rem 0;display:flex;flex-wrap:wrap;gap:.25rem .8rem;font-size:.88rem}
+ul.res{list-style:none;padding:0}ul.res li{border-bottom:1px solid var(--line);padding:.45rem 0}ul.res span{color:var(--mute);font-size:.92rem}
+mark{background:color-mix(in srgb,var(--gold) 45%,transparent);color:inherit}.flash{animation:fl 2s}@keyframes fl{from{background:var(--hit)}}
+dl.gl dt{font-family:var(--fhead);color:var(--gold);margin-top:.9rem}dl.gl dd{margin:0}
+footer{background:var(--red);color:var(--on-red);text-align:center;padding:.9rem 1rem;font-size:.9rem}
+@media (max-width:900px){.layout{grid-template-columns:1fr}#side{display:none;position:fixed;inset:var(--hh) 0 0 0;height:auto;z-index:25;width:100%}body.sideopen #side{display:block}#sidebtn{display:inline-block}ol.toc{columns:1}main{padding:1rem}.tools .hide-m{display:none}}
+@media print{.top,#side,footer,.unav,.jump,.inw{display:none}.layout{display:block}main{max-width:none;padding:0}body{background:#fff;color:#000}}
 
 </style>
 </head>
 <body>
-<div class="meander" aria-hidden="true"></div>
-<div class="hero">
-  <button class="theme" id="theme" type="button">Dark / Light</button>
-  <svg viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
-    <path d="M50 88C26 84 12 64 14 40M50 88c24-4 38-24 36-48" stroke-width="2.5"/>
-    <g fill="currentColor" stroke="none">
-      <ellipse cx="17" cy="62" rx="3" ry="6" transform="rotate(-25 17 62)"/><ellipse cx="14" cy="48" rx="3" ry="6" transform="rotate(-8 14 48)"/><ellipse cx="22" cy="75" rx="3" ry="6" transform="rotate(-45 22 75)"/><ellipse cx="33" cy="84" rx="3" ry="6" transform="rotate(-65 33 84)"/>
-      <ellipse cx="83" cy="62" rx="3" ry="6" transform="rotate(25 83 62)"/><ellipse cx="86" cy="48" rx="3" ry="6" transform="rotate(8 86 48)"/><ellipse cx="78" cy="75" rx="3" ry="6" transform="rotate(45 78 75)"/><ellipse cx="67" cy="84" rx="3" ry="6" transform="rotate(65 67 84)"/>
-    </g>
-    <path d="M30 40h40M34 40v24M44 40v24M56 40v24M66 40v24M28 64h44M30 40l20-12 20 12"/>
-  </svg>
-  <h1>Corpus Iuris Antiquum</h1>
-  <p class="sub">An open library of Gratian’s Decretum and the law of Spain, from the Siete Partidas to the Civil Code.</p>
-  <div class="spqr">LEX · IVS · AEQVITAS</div>
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top">
+  <button id="sidebtn" type="button" aria-label="Show or hide the contents tree">Contents</button>
+  <a class="brand" href="#/">Corpus Iuris Antiquum <small>Version 1</small></a>
+  <form id="sf" role="search"><input id="q" type="search" placeholder="Search the laws…  (press / )" aria-label="Search the laws" autocomplete="off"><select id="scope" aria-label="Where to search"></select><button type="submit">Search</button></form>
+  <div class="tools"><a href="#/saved">Saved</a><a href="#/pending">Pending</a><a href="#/glossary">Glossary</a><a href="#/about">About</a>
+    <label class="hide-m"><input type="checkbox" id="pgt"> Source pages</label>
+    <button id="fsm" type="button" aria-label="Smaller text">A−</button><button id="fsp" type="button" aria-label="Larger text">A+</button><button id="theme" type="button">Day / Night</button></div>
+</header>
+<div class="layout">
+  <nav id="side" aria-label="Contents"><div id="tree"></div></nav>
+  <main id="main" tabindex="-1"><noscript><p>This library needs JavaScript to search and browse.</p></noscript><p class="meta">Loading…</p></main>
 </div>
-<div class="meander" aria-hidden="true"></div>
-
-<main>
-  <noscript><p class="empty">This library needs JavaScript to search and browse.</p></noscript>
-  <div class="views" id="views"></div>
-  <form class="search" role="search" onsubmit="return false">
-    <input id="q" type="search" placeholder="Search titles, Latin text or English notes…" aria-label="Search the corpus" autocomplete="off">
-  </form>
-  <div class="tabs" id="tabs" role="group" aria-label="Filter by group"></div>
-  <p class="count" id="count"></p>
-  <div id="out"></div>
-</main>
-
-<footer>A non-profit project. Texts come from public-domain editions; the OCR works are uncorrected and must be checked against the scans. See LICENSES.md for sources and rights notes.</footer>
-<div class="meander" aria-hidden="true"></div>
-
-<div class="reader" id="reader" role="dialog" aria-modal="true" aria-labelledby="rt">
-  <article class="sheet"><button class="close" id="close" type="button">Close</button><header><div class="orn" aria-hidden="true">❖ ❖ ❖</div><h2 id="rt"></h2><div class="meta" id="rm"></div></header><div class="body" id="rb"></div></article>
-</div>
-
+<footer>Version 1. A non-profit project. Texts come from public-domain editions; the scanned works are machine-corrected and must be checked against the scans. See LICENSES.md for sources and rights notes.</footer>
 <script>
 (function () {
 "use strict";
 var $ = function (i) { return document.getElementById(i); };
-var D = null, view = "lib", cur = "all", C = {}, R = {id: null, uid: null}, term = "", stop = false;
-var LANG = { la: "Latin text", es: "Spanish original text", grc: "Greek text" };
-var ST = { text: "text entered", sample: "sample text", awaiting: "awaiting transcription", placeholder: "placeholder" };
-var QL = { ocr: "uncorrected OCR", clean: "clean transcription", transcribed: "supplied transcription" };
-function roman(n) { var m = [[10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]], s = ""; m.forEach(function (p) { while (n >= p[0]) { s += p[1]; n -= p[0]; } }); return s; }
+var D = null, S = {}, C = {}, TREE = false, R = null;
+var ST = { text: "text entered", placeholder: "placeholder" };
+var QL = { ocr: "machine-corrected OCR", clean: "clean transcription", transcribed: "supplied transcription" };
+var LANG = { la: "Latin", es: "Castilian", grc: "Greek" };
 function nz(s) { return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/v/g, "u").replace(/j/g, "i"); }
 function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
-function hl(s, q) {
-  s = esc(s); if (!q) return s;
-  var p = q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/[uv]/gi, "[uvUV]").replace(/[ij]/gi, "[ijIJ]");
-  try { return s.replace(new RegExp("(" + p + ")", "ig"), "<mark>$1</mark>"); } catch (e) { return s; }
+function rx(t) {
+  var m = { a: "aáàâä", e: "eéèêë", i: "iíìîïjí", o: "oóòôö", u: "uúùûüv", n: "nñ", c: "cç", v: "uv", j: "ij" };
+  return t.split("").map(function (ch) { var s = m[ch.toLowerCase()]; return s ? "[" + s + s.toUpperCase() + "]" : ch.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }).join("");
 }
-function grp(id) { return D.groups.filter(function (g) { return g.texts.indexOf(id) > -1; }).map(function (g) { return g.short; }).join(" and "); }
-function empty(q) { return '<p class="empty">Nothing matches “' + esc(q) + '”. Spellings with u/v and i/j count as the same.</p>'; }
-function gh(g, sub) { return '<div class="grp"><div class="orn" aria-hidden="true">❦</div><h2>' + esc(g.title) + "</h2>" + (sub ? "<p>" + esc(g.sub) + "</p>" : "") + "</div>"; }
+function hl(s, terms) {
+  s = esc(s); if (!terms || !terms.length) return s;
+  try { return s.replace(new RegExp("(" + terms.map(rx).join("|") + ")", "gi"), "<mark>$1</mark>"); } catch (e) { return s; }
+}
+function parseQ(q) {
+  var ph = [], tm = [];
+  q = q.replace(/"([^"]+)"/g, function (_, p) { ph.push(nz(p).trim()); return " "; });
+  nz(q).split(/[^a-z0-9*]+/).forEach(function (w) { if (w.replace(/\*/g, "").length >= 3) tm.push(w); });
+  ph.forEach(function (p) { p.split(/[^a-z0-9]+/).forEach(function (w) { if (w.length >= 3) tm.push(w); }); });
+  var hs = tm.map(function (w) { return w.replace(/\*/g, ""); }).concat(ph.filter(function (p) { return p.length > 2; }));
+  return { terms: tm.filter(function (w, i) { return tm.indexOf(w) === i; }), phrases: ph, hl: hs };
+}
+function parseHash() {
+  var h = location.hash.replace(/^#\/?/, ""), qi = h.indexOf("?"), qs = qi > -1 ? h.slice(qi + 1) : "";
+  if (qi > -1) h = h.slice(0, qi);
+  var o = {}; qs.split("&").forEach(function (kv) { var a = kv.split("="); if (a[0]) o[a[0]] = decodeURIComponent((a[1] || "").replace(/\+/g, " ")); });
+  return { p: h.split("/").filter(Boolean), q: o };
+}
+function href(id, uid, pv, h) { return "#/w/" + id + (uid ? "/" + uid : "") + (pv ? "/" + pv : "") + (h ? "?h=" + encodeURIComponent(h) : ""); }
+function hasText(id) { return D.texts[id].parts.length > 0; }
+function nUnits(id) { var n = 0; D.texts[id].parts.forEach(function (p) { n += p.units.length; }); return n; }
+function nProv(id) { var n = 0; D.texts[id].parts.forEach(function (p) { p.units.forEach(function (u) { n += u.n || 0; }); }); return n; }
+function flat(id) { var a = []; D.texts[id].parts.forEach(function (p) { p.units.forEach(function (u) { a.push({ p: p, u: u }); }); }); return a; }
+function getFile(id, f) { var k = id + "." + f; if (!C[k]) C[k] = fetch("data/texts/" + id + ".c" + f + ".json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); return C[k]; }
+function getSearch(id) { if (!S[id]) S[id] = fetch("data/search/" + id + ".json").then(function (r) { return r.json(); }); return S[id]; }
+function main(h) { $("main").innerHTML = h; }
+function title(t) { document.title = t + " | Corpus Iuris Antiquum"; }
 
-function bar() {
+/* ---------- navigation tree ---------- */
+function buildTree() {
   var h = "";
-  [["lib", "Library"], ["toc", "Table of Contents"], ["pend", "Pending"], ["gl", "Glossary"]].forEach(function (v) { h += '<button type="button" data-v="' + v[0] + '" aria-pressed="' + (view === v[0]) + '">' + v[1] + "</button>"; });
-  $("views").innerHTML = h;
-  h = '<button type="button" data-g="all" aria-pressed="' + (cur === "all") + '">All</button>';
-  D.groups.forEach(function (g) { h += '<button type="button" data-g="' + g.id + '" aria-pressed="' + (cur === g.id) + '">' + esc(g.short) + "</button>"; });
-  $("tabs").innerHTML = h; $("tabs").style.display = (view === "gl" || view === "pend") ? "none" : "";
-}
-function ftBtn(q) { return q.length > 2 ? '<div class="bar"><button type="button" id="ft">Search the full text of every work for “' + esc(q) + '”</button></div>' : ""; }
-function lib(q, nq) {
-  var h = "", seen = {}, n = 0;
   D.groups.forEach(function (g) {
-    if (cur !== "all" && cur !== g.id) return;
-    var k = 0, c = "";
+    h += '<details class="tg" open><summary>' + esc(g.title) + "</summary>";
     g.texts.forEach(function (id) {
-      var x = D.texts[id]; if (nq && x.nh.indexOf(nq) < 0) return;
-      k++; if (!seen[id]) { seen[id] = 1; n++; }
-      c += '<button class="card" type="button" data-id="' + id + '"><span class="n">' + roman(k) + "</span><h3>" + hl(x.title, q) + '</h3><span class="d">' + esc(x.date) + '</span><span class="tag">' + esc(ST[x.status]) + (x.quality ? "; " + QL[x.quality] : "") + "</span></button>";
-    });
-    if (k) h += gh(g, true) + '<div class="list">' + c + "</div>";
-  });
-  $("out").innerHTML = (h || empty(q)) + ftBtn(q);
-  $("count").textContent = n + (n === 1 ? " work" : " works") + (q ? " found by title" : " in the corpus");
-}
-function toc(q, nq) {
-  var h = "", nu = 0, nt = 0;
-  D.groups.forEach(function (g) {
-    if (cur !== "all" && cur !== g.id) return;
-    var b = "";
-    g.texts.forEach(function (id) {
-      var x = D.texts[id], tm = !nq || nz(x.title).indexOf(nq) > -1, inner = "", cnt = 0;
-      x.parts.forEach(function (p) {
-        var us = p.units.filter(function (u) { return tm || nz(p.title + " " + u.t).indexOf(nq) > -1; });
-        if (!us.length) return; cnt += us.length;
-        inner += '<div class="ph">' + hl(p.title, q) + "</div>";
-        us.forEach(function (u) { inner += '<button type="button" class="leaf" data-id="' + id + '" data-u="' + u.id + '">' + hl(u.t, q) + "</button>"; });
+      var m = D.texts[id];
+      if (!hasText(id)) { h += '<a class="tw ph" data-w="' + id + '" href="#/w/' + id + '">' + esc(m.title) + " (placeholder)</a>"; return; }
+      h += '<details class="tx" data-w="' + id + '"><summary><a href="#/w/' + id + '">' + esc(m.title) + "</a></summary>";
+      m.parts.forEach(function (p) {
+        h += '<details class="tp" data-p="' + id + "/" + p.id + '"><summary>' + esc(p.title) + "</summary>";
+        p.units.forEach(function (u) { h += '<a class="tu" data-u="' + id + "/" + u.id + '" href="' + href(id, u.id) + '">' + esc(u.t) + "</a>"; });
+        h += "</details>";
       });
-      if (!x.parts.length && tm) inner = '<p class="todo" style="margin:.5rem .9rem">' + (x.status === "placeholder" ? "Placeholder. No text yet." : "No contents yet.") + "</p>";
-      if (!inner) return; nt++; nu += cnt;
-      b += "<details" + (nq ? " open" : "") + '><summary><button type="button" class="lnk" data-id="' + id + '">' + hl(x.title, q) + '</button><span class="d">' + esc(x.date) + "</span></summary>" + inner + "</details>";
+      h += "</details>";
     });
-    if (b) h += gh(g, false) + b;
+    h += "</details>";
   });
-  $("out").innerHTML = (h ? '<div class="bar"><button type="button" id="xp">Expand or collapse all</button></div>' + h : empty(q)) + ftBtn(q);
-  $("count").textContent = nu + " titles and sections in " + nt + " works. Where an OCR work shows a range such as “Títulos 3–5”, the headings between were not recognised.";
+  $("tree").innerHTML = h; TREE = true;
 }
-function pending(q, nq) {
-  var h = "", n = 0;
-  D.placeholders.forEach(function (p) {
-    if (nq && nz(p.title + " " + p.needs + " " + p.reason + " " + p.lookAt).indexOf(nq) < 0) return; n++;
-    h += '<div class="card static"><span class="n">✦</span><h3>' + hl(p.title, q) + '</h3><span class="d">' + esc(p.group === "a" ? "Canon Law" : "Spanish Tradition") + "</span><p><b>Needed:</b> " + hl(p.needs, q) + "</p><p>" + hl(p.reason, q) + "</p><p><b>Look at:</b> " + hl(p.lookAt, q) + "</p></div>";
-  });
-  $("out").innerHTML = h ? '<div class="list">' + h + "</div>" : empty(q);
-  $("count").textContent = n + " items waiting for a source or a rights decision.";
-}
-function gloss(q, nq) {
-  var h = "", n = 0;
-  D.glossary.forEach(function (e) { if (nq && nz(e[0] + " " + e[1]).indexOf(nq) < 0) return; n++; h += "<dt>" + hl(e[0], q) + "</dt><dd>" + hl(e[1], q) + "</dd>"; });
-  $("out").innerHTML = h ? '<dl class="gl">' + h + "</dl>" : empty(q); $("count").textContent = n + " terms";
-}
-function render() { if (!D) return; bar(); var q = $("q").value.trim(), nq = nz(q); (view === "toc" ? toc : view === "gl" ? gloss : view === "pend" ? pending : lib)(q, nq); }
-
-/* ---------- content loading and full-text scanning ---------- */
-function getFile(id, f) {
-  var k = id + "." + f;
-  if (!C[k]) C[k] = fetch("data/texts/" + id + ".c" + f + ".json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
-  return C[k];
-}
-function files(id) { var s = {}; D.texts[id].parts.forEach(function (p) { p.units.forEach(function (u) { s[u.f] = 1; }); }); return Object.keys(s); }
-function btext(b) { return b[0] === "pg" ? "" : b[1]; }
-function snippet(t, i, len) { var a = Math.max(0, i - 50), z = Math.min(t.length, i + len + 70); return (a ? "… " : "") + t.slice(a, z) + (z < t.length ? " …" : ""); }
-function scan(ids, q, out, status, done) {
-  var nq = nz(q), jobs = [], hits = 0, nf = 0, MAX = 150; stop = false;
-  ids.forEach(function (id) { files(id).forEach(function (f) { jobs.push([id, f]); }); });
-  (function next(i) {
-    if (stop || i >= jobs.length || hits >= MAX) { status(hits >= MAX ? "Showing the first " + MAX + " matches. Use a more specific phrase to narrow them." : stop ? "Stopped." : "Done: " + hits + " matching passages."); done && done(); return; }
-    var id = jobs[i][0], f = jobs[i][1];
-    status("Searching file " + (i + 1) + " of " + jobs.length + " (" + hits + " matches so far)…");
-    getFile(id, f).then(function (j) {
-      D.texts[id].parts.forEach(function (p) { p.units.forEach(function (u) {
-        if (String(u.f) !== String(f) || !j.u[u.id]) return;
-        j.u[u.id].forEach(function (b) {
-          var t = btext(b); if (!t || hits >= MAX) return; var x = nz(t).indexOf(nq);
-          if (x > -1) { hits++; out('<button type="button" class="hit-r" data-id="' + id + '" data-u="' + u.id + '" data-q="' + esc(q) + '"><b>' + esc(D.texts[id].title) + "</b> · " + esc(u.t) + "<br><span>" + hl(snippet(t, x, q.length), q) + "</span></button>"); }
-        });
-      }); });
-      next(i + 1);
-    }).catch(function () { next(i + 1); });
-  })(0);
-}
-function runFullText(q, ids, boxId) {
-  var box = $(boxId); box.innerHTML = '<p class="meta" id="ftst"></p><button type="button" id="ftstop" class="lnk">Stop</button><div id="ftres"></div>';
-  scan(ids, q, function (h) { $("ftres").insertAdjacentHTML("beforeend", h); }, function (s) { $("ftst").textContent = s; });
+function syncTree(id, uid) {
+  if (!TREE) buildTree();
+  [].forEach.call(document.querySelectorAll("#tree .on"), function (e) { e.classList.remove("on"); });
+  [].forEach.call(document.querySelectorAll("#tree details.tx,#tree details.tp"), function (d) { d.open = false; });
+  if (!id) return;
+  var w = document.querySelector('#tree details.tx[data-w="' + id + '"]'); if (w) { w.open = true; }
+  var a = document.querySelector('#tree a.tw[data-w="' + id + '"]'); if (a) a.classList.add("on");
+  if (uid) {
+    var u = document.querySelector('#tree a.tu[data-u="' + id + "/" + uid + '"]');
+    if (u) { u.classList.add("on"); var p = u.closest("details.tp"); if (p) p.open = true; if (u.scrollIntoView) u.scrollIntoView({ block: "nearest" }); }
+  }
 }
 
-/* ---------- reader ---------- */
-function blocksHtml(bl) {
+/* ---------- pages ---------- */
+function home() {
+  title("Library"); syncTree(null);
+  var h = '<h1>Library</h1><p class="lead">Gratian’s Decretum and the law of Spain, in public-domain editions. Choose a work from the contents tree, or search all of them. Every section has its own link.</p>';
+  D.groups.forEach(function (g) {
+    h += "<h2>" + esc(g.title) + '</h2><p class="meta">' + esc(g.sub) + '</p><table class="cat"><thead><tr><th>Work</th><th>Date</th><th>Language</th><th>Provisions</th><th>Status</th></tr></thead><tbody>';
+    g.texts.forEach(function (id) {
+      var m = D.texts[id], n = nProv(id);
+      h += '<tr><td><a href="#/w/' + id + '">' + esc(m.title) + "</a></td><td>" + esc(m.date) + "</td><td>" + esc(LANG[m.lang] || m.lang) + "</td><td>" + (n ? n.toLocaleString("en") : "–") + "</td><td>" + esc(ST[m.status]) + (m.quality ? "; " + esc(QL[m.quality]) : "") + "</td></tr>";
+    });
+    h += "</tbody></table>";
+  });
+  main(h);
+}
+function workPage(id) {
+  var m = D.texts[id]; if (!m) return home();
+  title(m.title); syncTree(id);
+  var h = '<p class="crumb"><a href="#/">Library</a> › ' + esc(m.title) + "</p><h1>" + esc(m.title) + '</h1><dl class="mt"><dt>Date</dt><dd>' + esc(m.date) + "</dd><dt>Kind</dt><dd>" + esc(m.kind) + "</dd><dt>Language</dt><dd>" + esc(LANG[m.lang] || m.lang) + "</dd><dt>Status</dt><dd>" + esc(ST[m.status]) + (m.quality ? "; " + esc(QL[m.quality]) : "") + "</dd>";
+  var sr = m.source || {};
+  h += "<dt>Source</dt><dd>" + esc(sr.edition || "") + (sr.urls || []).map(function (u) { return /^https?:\/\//.test(u.url) ? '<br><a href="' + esc(u.url) + '" target="_blank" rel="noopener">' + esc(u.label) + "</a>" : ""; }).join("") + "</dd></dl>";
+  h += "<p>" + esc(m.summary) + "</p>";
+  if (m.notes) h += '<p class="note">' + esc(m.notes) + "</p>";
+  if (!m.parts.length) { main(h + '<p class="note">No text yet. This work is a placeholder in version 1. See <a href="#/saved">Saved</a><a href="#/pending">Pending</a>.</p>'); return; }
+  h += '<form class="inw" data-w="' + id + '"><input type="search" placeholder="Search in this work…" aria-label="Search in this work"><button>Search</button></form><h2>Contents</h2>';
+  m.parts.forEach(function (p) {
+    h += "<h3>" + esc(p.title) + '</h3><ol class="toc">';
+    p.units.forEach(function (u) { h += '<li><a href="' + href(id, u.id) + '">' + esc(u.t) + "</a>" + (u.n ? ' <span class="cnt">' + u.n + "</span>" : "") + "</li>"; });
+    h += "</ol>";
+  });
+  main(h);
+}
+function blocks(bl, terms, id) {
   var h = "";
   bl.forEach(function (b) {
     var k = b[0], t = b[1];
-    if (k === "pg") h += '<div class="pg">' + esc(t) + "</div>";
-    else if (k === "h") h += '<h3 class="sh">' + hl(t, term) + "</h3>";
-    else if (k === "k") h += '<p class="canonh">' + hl(t, term) + "</p>";
-    else if (k === "a") h += '<p class="art"><b>' + esc(b[2] || "") + "</b> " + hl(t, term) + "</p>";
-    else h += '<p class="' + (k === "d" ? "dictum" : "tx") + '" lang="' + esc(D.texts[R.id].lang) + '">' + hl(t, term) + "</p>";
+    if (k === "pg") h += '<span class="pgm">[' + esc(t) + "]</span>";
+    else if (k === "h") h += '<h4 class="sh">' + hl(t, terms) + "</h4>";
+    else if (k === "r") h += '<p class="rub">' + hl(t, terms) + "</p>";
+    else if (k === "k") h += '<p class="canon">' + hl(t, terms) + "</p>";
+    else h += '<p class="' + (k === "d" ? "dictum" : "tx") + '" lang="' + esc(D.texts[id].lang) + '">' + hl(t, terms) + "</p>";
   });
   return h;
 }
-function flat(id) { var a = []; D.texts[id].parts.forEach(function (p) { p.units.forEach(function (u) { a.push({ p: p, u: u }); }); }); return a; }
-function showOutline(id) {
-  var m = D.texts[id];
-  $("rt").textContent = m.title; $("rm").textContent = grp(id) + ", " + m.date + ", " + m.kind;
-  var b = '<div class="tags"><span class="tag">' + esc(ST[m.status]) + "</span>" + (m.quality ? '<span class="tag">' + esc(QL[m.quality]) + "</span>" : "") + '<span class="tag">' + esc(LANG[m.lang] || m.lang) + "</span></div>";
-  b += "<h3>About this work</h3><p>" + esc(m.summary) + "</p>";
-  if (m.notes) b += '<p class="todo">' + esc(m.notes) + "</p>";
-  var sr = m.source || {};
-  b += '<h3>Source</h3><p class="meta">' + esc(sr.edition || "") + "</p>";
-  (sr.urls || []).forEach(function (u) { if (/^https?:\/\//.test(u.url)) b += '<p class="meta"><a href="' + esc(u.url) + '" target="_blank" rel="noopener">' + esc(u.label) + "</a></p>"; });
-  if (m.parts.length) {
-    b += '<h3>Find in this work</h3><div class="fit"><input id="fq" type="search" placeholder="Word or phrase…" aria-label="Find in this work"><button type="button" id="fgo" class="lnk">Search</button></div><div id="fres"></div>';
-    b += "<h3>Contents</h3>";
-    m.parts.forEach(function (p) {
-      b += "<details" + (m.parts.length === 1 ? " open" : "") + "><summary>" + esc(p.title) + '<span class="d">' + p.units.length + " sections</span></summary>";
-      p.units.forEach(function (u) { b += '<button type="button" class="leaf" data-id="' + id + '" data-u="' + u.id + '">' + esc(u.t) + "</button>"; });
-      b += "</details>";
-    });
-  } else b += '<p class="todo">No text yet. See the Pending view.</p>';
-  $("rb").innerHTML = b; $("reader").scrollTop = 0;
-}
-function showUnit(id, uid) {
-  var m = D.texts[id], L = flat(id), i = -1; L.forEach(function (x, k) { if (x.u.id === uid) i = k; });
-  if (i < 0) return showOutline(id);
-  var x = L[i];
-  $("rt").textContent = x.u.t; $("rm").textContent = m.title + ", " + x.p.title;
-  $("rb").innerHTML = '<p class="meta">Loading…</p>'; $("reader").scrollTop = 0;
+function unitPage(id, uid, pv, hq) {
+  var m = D.texts[id]; if (!m) return home();
+  var L = flat(id), i = -1; L.forEach(function (x, k) { if (x.u.id === uid) i = k; });
+  if (i < 0) return workPage(id);
+  var x = L[i], terms = hq ? parseQ(hq).hl : [];
+  title(x.u.t + " – " + m.title); syncTree(id, uid);
+  main('<p class="crumb"><a href="#/">Library</a> › <a href="#/w/' + id + '">' + esc(m.title) + "</a> › " + esc(x.p.title) + "</p><h1>" + esc(x.u.t) + '</h1><p class="meta">Loading…</p>');
   getFile(id, x.u.f).then(function (j) {
-    if (R.id !== id || R.uid !== uid) return;
-    var nav = '<div class="unav"><button type="button" class="lnk" data-id="' + id + '">Contents</button>' + (i > 0 ? '<button type="button" class="lnk" data-id="' + id + '" data-u="' + L[i - 1].u.id + '">‹ Previous</button>' : "") + (i < L.length - 1 ? '<button type="button" class="lnk" data-id="' + id + '" data-u="' + L[i + 1].u.id + '">Next ›</button>' : "") + "</div>";
-    var note = m.quality === "ocr" ? '<p class="todo">Uncorrected OCR. Check any passage against the scan before quoting it.</p>' : "";
-    $("rb").innerHTML = nav + note + blocksHtml(j.u[uid] || []) + nav;
-    if (term) { var mk = $("rb").querySelector("mark"); if (mk && mk.scrollIntoView) mk.scrollIntoView({ block: "center" }); }
-  }).catch(function () { $("rb").innerHTML = '<p class="todo">This section could not be loaded.</p>'; });
+    var cur = parseHash(); if (cur.p[1] !== id || cur.p[2] !== uid) return;
+    var provs = j.u[uid] || [], nav = '<nav class="unav" aria-label="Section navigation">' + (i > 0 ? '<a href="' + href(id, L[i - 1].u.id) + '">‹ ' + esc(L[i - 1].u.t) + "</a>" : "<span></span>") + (i < L.length - 1 ? '<a href="' + href(id, L[i + 1].u.id) + '">' + esc(L[i + 1].u.t) + " ›</a>" : "<span></span>") + "</nav>";
+    var h = '<p class="crumb"><a href="#/">Library</a> › <a href="#/w/' + id + '">' + esc(m.title) + "</a> › " + esc(x.p.title) + "</p><h1>" + esc(x.u.t) + "</h1>";
+    if (m.quality === "ocr") h += '<p class="note small">Machine-corrected OCR. It may still contain errors: check any passage against the scan before quoting it. <a href="#/about">How the text was corrected</a>.</p>';
+    if (hq) h += '<p class="small">Highlighting “' + esc(hq) + '”. <a href="' + href(id, uid) + '">Clear</a></p>';
+    var labels = provs.map(function (p, k) { return p.n ? '<a href="' + href(id, uid, "p" + (k + 1), hq) + '">' + esc(p.n) + "</a>" : ""; }).filter(Boolean);
+    if (labels.length > 1) h += '<details class="jump"><summary>' + labels.length + " provisions in this section</summary><p>" + labels.join(" ") + "</p></details>";
+    h += nav;
+    provs.forEach(function (p, k) {
+      h += '<article class="prov" id="p' + (k + 1) + '">' + (p.n ? '<h3 class="pn"><a href="' + href(id, uid, "p" + (k + 1), hq) + '" title="Link to this provision">' + esc(p.n) + '</a> <button class="star" type="button" data-id="' + id + '" data-u="' + uid + '" data-p="p' + (k + 1) + '" data-l="' + esc(p.n) + '" data-t="' + esc(x.u.t) + '" aria-label="Save this provision">' + (isSaved(id, uid, "p" + (k + 1)) ? "★" : "☆") + "</button></h3>" : "") + blocks(p.b, terms, id) + "</article>";
+    });
+    main(h + nav);
+    var el = pv && $(pv); if (!el) el = $("main").querySelector("mark");
+    if (el) { el.scrollIntoView({ block: "start" }); if (pv) el.classList.add("flash"); } else window.scrollTo(0, 0);
+  }).catch(function () { main('<h1>' + esc(x.u.t) + '</h1><p class="note">This section could not be loaded.</p>'); });
+}
+function textOf(provs) { return provs.map(function (p) { return p.b.filter(function (b) { return b[0] !== "pg"; }).map(function (b) { return b[1]; }).join(" "); }); }
+function searchWork(id, pq, onhit) {
+  return getSearch(id).then(function (si) {
+    var sets = pq.terms.map(function (t) {
+      var pre = t.slice(-1) === "*", w = t.replace(/\*/g, ""), set = {};
+      if (pre) { Object.keys(si.w).forEach(function (k) { if (k.indexOf(w) === 0) si.w[k].forEach(function (u) { set[u] = 1; }); }); }
+      else (si.w[w] || []).forEach(function (u) { set[u] = 1; });
+      return set;
+    });
+    if (!sets.length) return 0;
+    var cand = Object.keys(sets[0]).filter(function (u) { return sets.every(function (s) { return s[u]; }); }).map(Number);
+    var L = flat(id), n = 0, hits = 0;
+    return cand.slice(0, 80).reduce(function (pr, ui) {
+      return pr.then(function () {
+        var fu = L[ui]; if (!fu || hits >= 60) return;
+        return getFile(id, fu.u.f).then(function (j) {
+          var provs = j.u[fu.u.id] || [], tx = textOf(provs), found = false;
+          provs.forEach(function (p, k) {
+            var t = nz(tx[k]); var ok = pq.terms.every(function (w) { var b = w.replace(/\*/g, ""); return t.indexOf(b) > -1; }) && pq.phrases.every(function (ph) { return t.indexOf(ph) > -1; });
+            if (ok && hits < 60) {
+              found = true; hits++;
+              var at = pq.hl.length ? t.indexOf(pq.hl[0]) : 0; at = Math.max(0, at);
+              var sn = (at > 60 ? "… " : "") + tx[k].slice(Math.max(0, at - 60), at + 150) + (tx[k].length > at + 150 ? " …" : "");
+              onhit({ id: id, uid: fu.u.id, ut: fu.u.t, pn: p.n, pv: "p" + (k + 1), sn: sn });
+            }
+          });
+          if (found) n++;
+        }).catch(function () {});
+      });
+    }, Promise.resolve()).then(function () { return { units: cand.length, shown: hits }; });
+  });
+}
+function searchPage(q, scope) {
+  title("Search: " + q); syncTree(null);
+  var pq = parseQ(q), ids = scope && scope !== "all" && D.texts[scope] ? [scope] : Object.keys(D.texts).filter(hasText);
+  var h = "<h1>Search</h1><p>Results for <b>" + esc(q) + "</b> in " + (ids.length === 1 ? esc(D.texts[ids[0]].title) : "all works") + '. Words are matched without regard to accents, and u/v and i/j count as the same letter. Use quotation marks for a phrase and * for a word beginning.</p>';
+  if (!pq.terms.length) { main(h + '<p class="note">Use words of at least three letters.</p>'); return; }
+  var nz2 = nz(q).replace(/[^a-z0-9 ]/g, ""), tm = [];
+  ids.forEach(function (id) { flat(id).forEach(function (x) { if (nz(x.u.t).indexOf(nz2.trim()) > -1 && nz2.trim().length > 2) tm.push('<li><a href="' + href(id, x.u.id) + '">' + esc(x.u.t) + "</a> <span class=\"cnt\">" + esc(D.texts[id].title) + "</span></li>"); }); });
+  if (tm.length) h += "<h2>Section titles</h2><ul class=\"res\">" + tm.slice(0, 20).join("") + "</ul>";
+  h += '<h2>In the text</h2><div id="sres"></div>';
+  main(h);
+  var tot = 0;
+  ids.reduce(function (pr, id) {
+    return pr.then(function () {
+      var box = document.createElement("div"); box.innerHTML = "<h3>" + esc(D.texts[id].title) + '</h3><p class="meta">Searching…</p><ul class="res"></ul>';
+      $("sres").appendChild(box); var ul = box.querySelector("ul");
+      return searchWork(id, pq, function (r) { tot++; ul.insertAdjacentHTML("beforeend", '<li><a href="' + href(r.id, r.uid, r.pv, q) + '"><b>' + esc(r.ut) + (r.pn ? " · " + esc(r.pn) : "") + "</b></a><br><span>" + hl(r.sn, pq.hl) + "</span></li>"); })
+        .then(function (res) { box.querySelector("p").textContent = ul.children.length ? (res.units > 80 || res.shown >= 60 ? "Showing the first " + ul.children.length + " matches. Add words to narrow the search." : ul.children.length + " matching provisions.") : "No matches."; if (!ul.children.length) box.style.opacity = ".6"; });
+    });
+  }, Promise.resolve()).then(function () { if (!tot) $("sres").insertAdjacentHTML("afterbegin", '<p class="note">Nothing found. Try fewer words, or part of a word with *.</p>'); });
+}
+function saved() { try { return JSON.parse(localStorage.getItem("saved") || "[]"); } catch (e) { return []; } }
+function isSaved(id, u, p) { return saved().some(function (s) { return s.id === id && s.u === u && s.p === p; }); }
+function toggleSave(b) {
+  var a = saved(), i = -1; a.forEach(function (s, k) { if (s.id === b.dataset.id && s.u === b.dataset.u && s.p === b.dataset.p) i = k; });
+  if (i > -1) { a.splice(i, 1); b.textContent = "☆"; } else { a.push({ id: b.dataset.id, u: b.dataset.u, p: b.dataset.p, l: b.dataset.l, t: b.dataset.t }); b.textContent = "★"; }
+  try { localStorage.setItem("saved", JSON.stringify(a)); } catch (e) {}
+}
+function savedPage() {
+  title("Saved"); syncTree(null);
+  var a = saved(), h = '<h1>Saved provisions</h1><p class="meta">Saved in this browser only. Use the star next to a provision to add it.</p>';
+  if (!a.length) { main(h + '<p class="note">Nothing saved yet.</p>'); return; }
+  h += '<ul class="res">'; a.forEach(function (s, k) { var m = D.texts[s.id]; if (m) h += '<li><a href="' + href(s.id, s.u, s.p) + '"><b>' + esc(m.title) + " · " + esc(s.t) + " · " + esc(s.l) + '</b></a> <button class="star rm" type="button" data-k="' + k + '" aria-label="Remove">remove</button></li>'; });
+  main(h + "</ul>");
+}
+function pending() {
+  title("Pending"); syncTree(null);
+  var h = '<h1>Pending</h1><p class="lead">Open items for later versions.</p><table class="cat"><thead><tr><th>Item</th><th>Needed</th><th>Why</th><th>Look at</th></tr></thead><tbody>';
+  D.placeholders.forEach(function (p) { h += "<tr><td>" + esc(p.title) + "</td><td>" + esc(p.needs) + "</td><td>" + esc(p.reason) + "</td><td>" + esc(p.lookAt) + "</td></tr>"; });
+  main(h + "</tbody></table>");
+}
+function glossary() {
+  title("Glossary"); syncTree(null);
+  var h = '<h1>Glossary</h1><dl class="gl">'; D.glossary.forEach(function (e) { h += "<dt>" + esc(e[0]) + "</dt><dd>" + esc(e[1]) + "</dd>"; });
+  main(h + "</dl>");
+}
+function about() {
+  title("About"); syncTree(null);
+  main('<h1>About this library</h1><h2>Version 1</h2><p>Version 1 contains all the texts that were available when it was built. Four Spanish works are placeholders (see <a href="#/saved">Saved</a><a href="#/pending">Pending</a>).</p>' +
+  '<h2>How the texts are organised</h2><p>Every work is arranged like a code: parts (books), then titles or sections, then numbered provisions (laws, articles or canons). Each section and each provision has its own address, which you can copy from the link on its heading. The tree on the left follows the same order.</p>' +
+  '<h2>Searching</h2><p>The search box looks through the text of every work. Accents are ignored, u/v and i/j count as the same letter, and all words must appear in the same provision. Put a phrase in quotation marks, or end a word with * to match any ending.</p>' +
+  '<h2>How the scanned texts were corrected</h2><p>The Siete Partidas, Ordenamiento de Alcalá, Nueva Recopilación, Recopilación de Indias and the 1870 Penal Code come from scanned books. Their text was cleaned by a program: spacing around punctuation was fixed, words split by the scan were joined, and clear single-letter errors were corrected when the corrected word is very common in the same books. About 4,400 corrections were made. The program cannot catch every error and can make mistakes, so check any passage against the scan before quoting it. The full list of changes is in <code>data/corrections.tsv</code>.</p>' +
+  '<h2>Sources and rights</h2><p>See <code>LICENSES.md</code> in the repository. Only public-domain editions and official legislation are used.</p>');
 }
 function route() {
-  var h = location.hash.slice(1).split("/"), id = h[0], uid = h[1] || null;
-  if (id && D.texts[id]) { R = { id: id, uid: uid }; $("reader").classList.add("on"); uid ? showUnit(id, uid) : showOutline(id); $("close").focus(); }
-  else { R = { id: null, uid: null }; $("reader").classList.remove("on"); }
+  var h = parseHash(), p = h.p;
+  if (!D) return;
+  if (!p.length) return home();
+  if (p[0] === "pending") return pending();
+  if (p[0] === "glossary") return glossary();
+  if (p[0] === "about") return about();
+  if (p[0] === "saved") return savedPage();
+  if (p[0] === "search") return searchPage(h.q.q || "", h.q.w);
+  if (p[0] === "w" && p[1]) return p[2] ? unitPage(p[1], p[2], p[3], h.q.h) : workPage(p[1]);
+  home();
 }
-function go(id, uid, t) { term = t || ""; var h = "#" + id + (uid ? "/" + uid : ""); if (location.hash !== h) location.hash = h; else route(); }
-function close_() { stop = true; $("reader").classList.remove("on"); R = { id: null, uid: null }; try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {} }
-
-$("q").addEventListener("input", function () { if (D) render(); });
-$("views").addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) { view = b.dataset.v; render(); } });
-$("tabs").addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) { cur = b.dataset.g; render(); } });
-$("out").addEventListener("click", function (e) {
-  var t = e.target;
-  if (t.id === "xp") { var d = document.querySelectorAll("#out details"), o = [].some.call(d, function (z) { return z.open; }); [].forEach.call(d, function (z) { z.open = !o; }); return; }
-  if (t.id === "ft") { var q = $("q").value.trim(); $("out").insertAdjacentHTML("beforeend", '<div id="ftbox"></div>'); runFullText(q, Object.keys(D.texts).filter(function (k) { return D.texts[k].parts.length; }), "ftbox"); return; }
-  if (t.id === "ftstop") { stop = true; return; }
-  var c = t.closest(".card,.leaf,.hit-r,.lnk"); if (!c || !c.dataset.id) return;
-  go(c.dataset.id, c.dataset.u, c.dataset.q || ($("q").value.trim().length > 2 ? $("q").value.trim() : ""));
-});
-$("rb").addEventListener("click", function (e) {
-  var t = e.target;
-  if (t.id === "fgo") { var q = $("fq").value.trim(); if (q.length > 1) runFullText(q, [R.id], "fres"); return; }
-  if (t.id === "ftstop") { stop = true; return; }
-  var c = t.closest(".leaf,.hit-r,.lnk"); if (c && c.dataset.id) go(c.dataset.id, c.dataset.u, c.dataset.q || "");
-});
-$("rb").addEventListener("keydown", function (e) { if (e.key === "Enter" && e.target.id === "fq") $("fgo").click(); });
-$("close").addEventListener("click", close_);
-$("reader").addEventListener("click", function (e) { if (e.target === this) close_(); });
-document.addEventListener("keydown", function (e) { if (e.key === "Escape") close_(); });
-window.addEventListener("hashchange", function () { if (D) route(); });
-$("theme").addEventListener("click", function () {
-  var r = document.documentElement, d = r.dataset.theme ? r.dataset.theme === "dark" : matchMedia("(prefers-color-scheme:dark)").matches;
-  r.dataset.theme = d ? "light" : "dark"; try { localStorage.setItem("theme", r.dataset.theme); } catch (e) {}
-});
+function init() {
+  var sel = $("scope"), o = '<option value="all">All works</option>';
+  D.groups.forEach(function (g) { g.texts.forEach(function (id) { if (hasText(id)) o += '<option value="' + id + '">' + esc(D.texts[id].title) + "</option>"; }); });
+  sel.innerHTML = o; buildTree();
+  $("sf").addEventListener("submit", function (e) { e.preventDefault(); var q = $("q").value.trim(); if (q) location.hash = "#/search?q=" + encodeURIComponent(q) + "&w=" + sel.value; });
+  $("main").addEventListener("submit", function (e) { var f = e.target.closest(".inw"); if (f) { e.preventDefault(); var q = f.querySelector("input").value.trim(); if (q) location.hash = "#/search?q=" + encodeURIComponent(q) + "&w=" + f.dataset.w; } });
+  route();
+}
+document.addEventListener("click", function (e) { var b = e.target.closest(".star"); if (!b) return; if (b.classList.contains("rm")) { var a = saved(); a.splice(+b.dataset.k, 1); try { localStorage.setItem("saved", JSON.stringify(a)); } catch (x) {} savedPage(); } else toggleSave(b); });
+window.addEventListener("hashchange", function () { document.body.classList.remove("sideopen"); route(); });
+document.addEventListener("keydown", function (e) { if (e.key === "/" && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) { e.preventDefault(); $("q").focus(); } });
+$("sidebtn").addEventListener("click", function () { document.body.classList.toggle("sideopen"); });
+$("theme").addEventListener("click", function () { var r = document.documentElement, d = r.dataset.theme ? r.dataset.theme === "dark" : matchMedia("(prefers-color-scheme:dark)").matches; r.dataset.theme = d ? "light" : "dark"; try { localStorage.setItem("theme", r.dataset.theme); } catch (e) {} });
+function fs(d) { var v = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--fs")) || 18; v = Math.max(14, Math.min(26, v + d)); document.documentElement.style.setProperty("--fs", v + "px"); try { localStorage.setItem("fs", v); } catch (e) {} }
+$("fsm").addEventListener("click", function () { fs(-1); }); $("fsp").addEventListener("click", function () { fs(1); });
+$("pgt").addEventListener("change", function () { document.body.classList.toggle("showpg", this.checked); try { localStorage.setItem("pg", this.checked ? "1" : ""); } catch (e) {} });
+try { var f0 = localStorage.getItem("fs"); if (f0) document.documentElement.style.setProperty("--fs", f0 + "px"); if (localStorage.getItem("pg")) { document.body.classList.add("showpg"); $("pgt").checked = true; } } catch (e) {}
 fetch("data/index.json").then(function (r) { return r.json(); }).then(function (d) {
-  D = d; Object.keys(D.texts).forEach(function (id) { D.texts[id].nh = nz(D.texts[id].h); });
-  render(); route();
-}).catch(function () { $("out").innerHTML = '<p class="empty">The library data could not be loaded. If you opened this file directly, serve the folder with a local web server (for example “python3 -m http.server”) or use the published GitHub Pages site.</p>'; });
+  D = d; Object.keys(D.texts).forEach(function (id) { D.texts[id].nh = nz(D.texts[id].h); }); init();
+}).catch(function () { main('<p class="note">The library data could not be loaded. If you opened this file directly, serve the folder with a local web server (for example “python3 -m http.server”) or use the published GitHub Pages site.</p>'); });
 })();
 
 </script>
